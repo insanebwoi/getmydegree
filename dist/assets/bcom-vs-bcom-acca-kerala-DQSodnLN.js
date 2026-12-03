@@ -1,0 +1,70 @@
+var e=`<p>A plain B.Com is enough for most accounts, banking, office and government jobs in Kerala. ACCA, a professional qualification from a UK accountancy body, adds value if you are aiming at audit, financial reporting or finance roles with Big Four firms, global delivery centres or Gulf employers. A &quot;B.Com with ACCA&quot; is usually an ordinary B.Com with ACCA coaching layered on top, and you can get much the same result by finishing a B.Com and starting ACCA afterwards or alongside.</p>
+<p>So the real question is not which degree to choose. It is whether you want ACCA at all, and if so, when you start it.</p>
+<h2>What is ACCA?</h2>
+<p>ACCA is the Association of Chartered Certified Accountants, a professional accountancy body based in the UK with members and students in many countries. It is not a degree. It is a professional qualification earned by passing exams, completing an ethics module and logging supervised work experience.</p>
+<p>Under the current structure on ACCA&#39;s website, there are 13 exams across three levels:</p>
+<ul>
+<li><strong>Applied Knowledge (3 exams):</strong> Business and Technology, Management Accounting, Financial Accounting.</li>
+<li><strong>Applied Skills (6 exams):</strong> Corporate and Business Law, Taxation, Financial Reporting, Performance Management, Financial Management, Audit and Assurance.</li>
+<li><strong>Strategic Professional (4 exams):</strong> two Essentials and two Options.</li>
+</ul>
+<p>To become a member you also need the Ethics and Professional Skills module and 36 months of relevant work experience with nine performance objectives signed off by a supervisor.</p>
+<p>ACCA is redesigning the qualification. Its published transition information renames the first two levels Knowledge and Expertise, with key transition deadlines around mid-2027. If you are starting now, read ACCA&#39;s current transition pages so you know which papers carry over.</p>
+<h2>What does &quot;B.Com with ACCA&quot; actually mean?</h2>
+<p>In most cases it means a regular or online B.Com from a university, with an ACCA training partner or coaching institute preparing you for ACCA exams at the same time. The degree is awarded by the university. The ACCA papers are set and marked by ACCA. They are two separate things sold as one package.</p>
+<p>Some universities design their B.Com syllabus so that it maps closely to ACCA papers, which can increase the exemptions you get. That is useful, but check two things:</p>
+<ul>
+<li><strong>The degree itself.</strong> It must come from a UGC-recognised university, and if it is distance or online, the programme needs a DEB entitlement for your admission session.</li>
+<li><strong>The exemption claim.</strong> Look up the exact university and degree in ACCA&#39;s own exemptions calculator rather than relying on a brochure.</li>
+</ul>
+<p>Ask for the coaching fee and the ACCA fees separately, in writing. Packages often show one combined number that hides what goes to the university, what goes to the coaching provider and what you will pay ACCA directly.</p>
+<h2>Which ACCA exemptions can a B.Com get you?</h2>
+<p>ACCA can award exemptions from a maximum of nine papers, and only from Applied Knowledge and Applied Skills. There are no exemptions from Strategic Professional exams.</p>
+<p>In general, B.Com graduates from many Indian universities can get exemptions from some Applied Knowledge papers, and sometimes from some Applied Skills papers. The exact list depends on your university and your degree, because ACCA assesses qualifications against its own syllabus. ACCA also charges a fee for each exemption it awards.</p>
+<p>To check yours:</p>
+<ol>
+<li>Use the exemptions calculator on accaglobal.com, searching for your university as the awarding body, not the study centre.</li>
+<li>Note which papers are exempt and which you must sit.</li>
+<li>After registering, ACCA confirms exemptions when it receives your documents.</li>
+</ol>
+<p>If you are still studying, ACCA&#39;s process allows some students on assessed courses to receive conditional exemptions that become full exemptions once you show proof of graduation.</p>
+<h2>Is there real demand for ACCA in Kerala and the Gulf?</h2>
+<p>Yes, in specific parts of the job market. Big Four firms and other global accounting and consulting firms run delivery centres in Kochi and Thiruvananthapuram. Their audit, assurance and financial reporting job adverts often list ACCA, qualified or part-qualified, alongside CA or CPA. Many of these teams serve clients in the Middle East.</p>
+<p>In the Gulf, ACCA is widely known among employers, especially in audit firms and in finance teams of international companies. It is one of several qualifications Gulf employers recognise, alongside CA, CMA and CPA.</p>
+<p>For ordinary accounts assistant, billing, banking and government roles in Kerala, ACCA is rarely required. A B.Com with Tally, Excel and GST knowledge is the usual expectation. Our guide to <a href="/blog/infopark-technopark-jobs-bcom-bba">non-tech jobs at Infopark and Technopark</a> covers those roles.</p>
+<h2>How do the cost and time compare?</h2>
+<p>We do not quote fee figures, but the shape of the cost is easy to describe.</p>
+<ul>
+<li><strong>A distance B.Com</strong> is the cheapest part. Fees are paid in rupees to the university over three years.</li>
+<li><strong>ACCA fees</strong> are charged by a UK body: registration, an annual subscription, a fee for each exam and a fee for each exemption. Taken together, ACCA usually costs several times what a distance B.Com does.</li>
+<li><strong>Coaching</strong> is a separate cost on top, and it varies widely between providers.</li>
+</ul>
+<p>On time, the B.Com takes three years. ACCA is a multi-year commitment after that, depending on your exemptions and how many papers you pass each session. The 36 months of experience can overlap with your exams if you are already working in accounts or finance.</p>
+<p>Ask for every fee in writing, including ACCA&#39;s own fees, before you commit.</p>
+<h2>What are the alternatives to a B.Com with ACCA?</h2>
+<p><strong>B.Com first, then ACCA.</strong> Finish a recognised B.Com, distance or regular, then register with ACCA and claim your exemptions. You keep full control over the coaching you choose and pay for ACCA only when you are sure. For working adults this is often the most practical route. Our guide to the <a href="/blog/distance-bcom-kerala">distance B.Com in Kerala</a> covers the degree.</p>
+<p><strong>CA (India).</strong> The Chartered Accountancy qualification from ICAI is the main route for statutory audit and tax practice in India. Commerce graduates who meet ICAI&#39;s minimum marks can use its direct entry route into the Intermediate level, and articleship training is required. Check the current rules on icai.org.</p>
+<p><strong>CMA US.</strong> The Certified Management Accountant qualification from the US-based IMA has two exam parts and focuses on management accounting and financial planning. It asks for a bachelor&#39;s degree, which IMA verifies, and two years of relevant experience. It is often chosen by people already in corporate finance roles.</p>
+<p><strong>M.Com or MBA.</strong> If you want an academic or management route rather than a professional one, see <a href="/blog/mcom-vs-mba">M.Com vs MBA</a>.</p>
+<h2>So who should choose which?</h2>
+<ul>
+<li><strong>Choose a plain B.Com</strong> if you want accounts, banking, office or PSC jobs, or if cost is a concern. You can add ACCA later.</li>
+<li><strong>Choose B.Com and then ACCA</strong> if you are aiming at audit, IFRS reporting or Big Four delivery centres, or at Gulf finance roles, and you want flexibility in how you study.</li>
+<li><strong>Consider an integrated package</strong> only if the university is recognised, the exemptions are confirmed in ACCA&#39;s calculator, and the full cost is in writing.</li>
+<li><strong>Look at CA</strong> if you want to practise as an auditor in India.</li>
+<li><strong>Look at CMA US</strong> if you are already in corporate finance and want a management accounting credential.</li>
+</ul>
+<p>If you work in the Gulf, also check how your degree will be attested and recognised there; see <a href="/blog/online-degree-valid-gulf-jobs">online degrees and Gulf jobs</a>.</p>
+<h2>How Get My Degree helps</h2>
+<p>We help you get the degree part right. That means checking your eligibility, explaining distance and online B.Com routes, shortlisting UGC-recognised universities, handling documentation and checking <a href="/credit-transfer">credit transfer</a> if you studied before. Fees can be paid in interest-free monthly instalments.</p>
+<p>We are not an ACCA training partner and we do not sell ACCA coaching. We cannot confirm exemptions; only ACCA can. We will help you look your university up in ACCA&#39;s calculator before you decide.</p>
+<p>See the <a href="/courses/bcom">B.Com programme</a> we place students into, or talk to us at our Thrissur (Vadanappally) or Tirur (Malappuram) branch through the <a href="/contact">contact page</a>.</p>
+<h2>Official sources</h2>
+<ul>
+<li><a href="https://www.accaglobal.com/gb/en/help/exemptions.html">ACCA: What is an exemption?</a></li>
+<li><a href="https://www.accaglobal.com/in/en/student/getting-started/acca-qualification-structure.html">ACCA Qualification structure (India)</a></li>
+<li><a href="https://www.icai.org/">Institute of Chartered Accountants of India</a></li>
+<li><a href="https://www.imanet.org/">Institute of Management Accountants (CMA US)</a></li>
+<li><a href="https://deb.ugc.ac.in/">UGC Distance Education Bureau</a></li>
+</ul>
+`,t=[{question:`What is ACCA?`,answer:`ACCA is the Association of Chartered Certified Accountants, a professional accountancy body based in the UK with members and students in many countries. It is not a degree. It is a professional qualification earned by passing exams, completing an ethics module and logging supervised work experience. Under the current structure on ACCA's website, there are 13 exams across three levels: - Applied Knowledge (3 exams): Business and Technology, Management Accounting, Financial Accounting.`},{question:`What does "B.Com with ACCA" actually mean?`,answer:`In most cases it means a regular or online B.Com from a university, with an ACCA training partner or coaching institute preparing you for ACCA exams at the same time. The degree is awarded by the university. The ACCA papers are set and marked by ACCA. They are two separate things sold as one package. Some universities design their B.Com syllabus so that it maps closely to ACCA papers, which can increase the exemptions you get. That is useful, but check two things: - The degree itself. It must come from a UGC-recognised university, and if it is distance or online, the programme needs a DEB entitlement for your admission session.`},{question:`Which ACCA exemptions can a B.Com get you?`,answer:`ACCA can award exemptions from a maximum of nine papers, and only from Applied Knowledge and Applied Skills. There are no exemptions from Strategic Professional exams. In general, B.Com graduates from many Indian universities can get exemptions from some Applied Knowledge papers, and sometimes from some Applied Skills papers. The exact list depends on your university and your degree, because ACCA assesses qualifications against its own syllabus. ACCA also charges a fee for each exemption it awards. To check yours:`},{question:`Is there real demand for ACCA in Kerala and the Gulf?`,answer:`Yes, in specific parts of the job market. Big Four firms and other global accounting and consulting firms run delivery centres in Kochi and Thiruvananthapuram. Their audit, assurance and financial reporting job adverts often list ACCA, qualified or part-qualified, alongside CA or CPA. Many of these teams serve clients in the Middle East. In the Gulf, ACCA is widely known among employers, especially in audit firms and in finance teams of international companies. It is one of several qualifications Gulf employers recognise, alongside CA, CMA and CPA. For ordinary accounts assistant, billing, banking and government roles in Kerala, ACCA is rarely required. A B.Com with Tally, Excel and GST knowledge is the usual expectation. Our guide to non-tech jobs at Infopark and Technopark covers those roles.`},{question:`How do the cost and time compare?`,answer:`We do not quote fee figures, but the shape of the cost is easy to describe. - A distance B.Com is the cheapest part. Fees are paid in rupees to the university over three years. - ACCA fees are charged by a UK body: registration, an annual subscription, a fee for each exam and a fee for each exemption. Taken together, ACCA usually costs several times what a distance B.Com does.`},{question:`What are the alternatives to a B.Com with ACCA?`,answer:`B.Com first, then ACCA. Finish a recognised B.Com, distance or regular, then register with ACCA and claim your exemptions. You keep full control over the coaching you choose and pay for ACCA only when you are sure. For working adults this is often the most practical route. Our guide to the distance B.Com in Kerala covers the degree. CA (India). The Chartered Accountancy qualification from ICAI is the main route for statutory audit and tax practice in India. Commerce graduates who meet ICAI's minimum marks can use its direct entry route into the Intermediate level, and articleship training is required. Check the current rules on icai.org. CMA US. The Certified Management Accountant qualification from the US-based IMA has two exam parts and focuses on management accounting and financial planning. It asks for a bachelor's degree, which IMA verifies, and two years of relevant experience. It is often chosen by people already in corporate finance roles.`}];export{t as faqs,e as html};

@@ -474,6 +474,126 @@ export const guideCourses: Record<string, { codes: string[]; label: string }> = 
     codes: ['BA', 'B.Com', 'BBA', 'MBA'],
     label: 'Programmes we place students into, at recognized universities',
   },
+  'migration-certificate-kerala-university': {
+    codes: ['B.Com', 'BA', 'BBA', 'BCA'],
+    label: 'Degrees students most often move into from a Kerala university',
+  },
+  'courses-not-allowed-distance-education-ugc': {
+    codes: ['BA', 'B.Com', 'BBA', 'BCA'],
+    label: 'Programmes that are allowed in distance and online mode',
+  },
+  'online-mba-vs-executive-mba': {
+    codes: ['MBA', 'M.Com'],
+    label: 'The online MBA, and the other master’s for managers',
+  },
+  'mba-specialisation-working-professionals': {
+    codes: ['MBA', 'M.Com', 'BBA'],
+    label: 'The MBA, and where a specialisation starts',
+  },
+  'career-options-after-distance-ba-kerala': {
+    codes: ['BA', 'MSW', 'MBA'],
+    label: 'The BA, and the master’s degrees that follow it',
+  },
+  'mba-after-bba-or-job-first': {
+    codes: ['BBA', 'MBA', 'M.Com'],
+    label: 'The BBA, and the master’s degrees after it',
+  },
+  'distance-degree-background-verification': {
+    codes: ['B.Com', 'BBA', 'BCA', 'MBA'],
+    label: 'Degrees from universities we have verified',
+  },
+  'infopark-technopark-jobs-bcom-bba': {
+    codes: ['B.Com', 'BBA', 'MBA', 'BCA'],
+    label: 'Degrees that lead to these roles',
+  },
+  'kerala-fyugp-vs-distance-degree': {
+    codes: ['BA', 'B.Com', 'BBA', 'B.Sc'],
+    label: 'Three-year degrees you can take while working',
+  },
+  'one-year-pg-distance-ugc-2026': {
+    codes: ['MBA', 'M.Com', 'MCA', 'MSW'],
+    label: 'Master’s degrees you can take while working',
+  },
+  'recognition-of-prior-learning-credits': {
+    codes: ['B.Com', 'BBA', 'BA', 'BCA'],
+    label: 'Degrees working adults most often complete',
+  },
+  'ai-tools-distance-degree-study': {
+    codes: ['BCA', 'B.Com', 'BBA', 'MBA'],
+    label: 'Programmes you can study this way',
+  },
+  'employer-sponsored-degree-india': {
+    codes: ['MBA', 'B.Com', 'BBA', 'MCA'],
+    label: 'Programmes employers most often sponsor',
+  },
+  'mba-after-distance-degree-kmat-cat': {
+    codes: ['MBA', 'BA', 'B.Com', 'BBA'],
+    label: 'The MBA, and the degrees that lead to it',
+  },
+  'bcom-vs-bcom-acca-kerala': {
+    codes: ['B.Com', 'M.Com', 'MBA'],
+    label: 'The B.Com, and where it continues',
+  },
+  'bca-eligibility-commerce-humanities': {
+    codes: ['BCA', 'B.Sc', 'MCA'],
+    label: 'The BCA, and the routes beside it',
+  },
+  'msw-vs-ma-sociology': {
+    codes: ['MSW', 'BA'],
+    label: 'The MSW, and the degree before it',
+  },
+  'hospital-healthcare-management-mba-kerala': {
+    codes: ['MBA', 'BBA', 'MSW'],
+    label: 'Management and social-sector programmes',
+  },
+  'bed-after-distance-degree-kerala': {
+    codes: ['BA', 'B.Sc', 'B.Com'],
+    label: 'Degrees that lead to a B.Ed',
+  },
+  'sgou-open-university-kerala-guide': {
+    codes: ['BA', 'B.Com', 'BBA', 'MBA'],
+    label: 'Programmes at universities we have verified',
+  },
+  'ignou-vs-online-university': {
+    codes: ['B.Com', 'BBA', 'BA', 'MBA'],
+    label: 'Online programmes at universities we have verified',
+  },
+  'degree-certificate-digilocker-nad': {
+    codes: ['B.Com', 'BBA', 'BCA', 'MBA'],
+    label: 'Degrees from universities we have verified',
+  },
+  'degree-certificate-name-correction': {
+    codes: ['B.Com', 'BBA', 'BA', 'MBA'],
+    label: 'Degrees from universities we have verified',
+  },
+  'duplicate-degree-certificate-kerala': {
+    codes: ['B.Com', 'BBA', 'BA', 'MBA'],
+    label: 'Degrees from universities we have verified',
+  },
+  'career-change-at-30-online-degree': {
+    codes: ['BBA', 'BCA', 'MBA', 'B.Com'],
+    label: 'Programmes that fit a career change',
+  },
+  'data-analytics-career-without-engineering': {
+    codes: ['BCA', 'B.Sc', 'B.Com', 'MCA'],
+    label: 'The degree routes into data work',
+  },
+  'digital-marketing-career-after-bba': {
+    codes: ['BBA', 'B.Com', 'MBA'],
+    label: 'Degrees that lead into marketing',
+  },
+  'finish-degree-2027-plan': {
+    codes: ['B.Com', 'BBA', 'BA', 'BCA'],
+    label: 'Degrees you can finish in 2027',
+  },
+  'kas-exam-degree-eligibility': {
+    codes: ['BA', 'B.Com', 'BBA', 'B.Sc'],
+    label: 'Degrees that meet the graduation requirement',
+  },
+  'wes-evaluation-distance-degree': {
+    codes: ['B.Com', 'BBA', 'BCA', 'MBA'],
+    label: 'Degrees from universities we have verified',
+  },
 }
 
 /**
