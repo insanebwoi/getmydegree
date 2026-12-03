@@ -4,7 +4,7 @@ seoTitle: "Online MBA vs Executive MBA: Which Fits You?"
 excerpt: "An executive MBA is built for people with several years of work behind them and usually means campus time. An online MBA fits almost any stage of a career. Here is how to tell which one suits you."
 description: "Online MBA vs executive MBA: experience rules at IIM-type programmes, weekend and campus formats, UGC and AICTE recognition, relative cost and a decision table."
 category: Study advice
-date: 2026-12-07
+date: 2026-12-06
 author: "GetMyDegree Academic Team"
 cover: /images/covers/online-mba-vs-executive-mba.webp
 keywords: "online mba vs executive mba, executive mba eligibility work experience, executive mba india working professionals, iim executive mba kerala, online mba or executive mba, emba vs online mba"

@@ -4,7 +4,7 @@ seoTitle: "Infopark and Technopark Jobs for B.Com and BBA Graduates"
 excerpt: "Kerala's IT parks hire far more than coders. Here are the finance, HR, operations, support, sales and coordination roles open to B.Com and BBA graduates, the skills that help, and how hiring works."
 description: "Infopark jobs for BCom graduates: the non-coding roles at Infopark, Technopark and Cyberpark, the skills that help, where to find openings and how BGV works."
 category: Study advice
-date: 2026-12-12
+date: 2026-12-11
 author: "GetMyDegree Academic Team"
 cover: /images/covers/infopark-technopark-jobs-bcom-bba.webp
 keywords: "infopark jobs for bcom graduates, technopark jobs for bcom, non it jobs in technopark, infopark non technical jobs, bba jobs infopark kochi, cyberpark kozhikode jobs, f&a jobs kerala"

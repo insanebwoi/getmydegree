@@ -4,7 +4,7 @@ seoTitle: "IGNOU vs Online University: Which Suits You?"
 excerpt: "IGNOU and UGC-entitled online programmes from other universities both lead to valid degrees. They differ in how you study, how exams work, how much support you get and what they cost. Here is a plain comparison for Kerala learners."
 description: "IGNOU vs online university: how recognition, term-end and proctored exams, pace, support and Kerala exam centres compare, and which route suits which learner."
 category: Admissions
-date: 2026-12-25
+date: 2026-12-24
 author: "GetMyDegree Academic Team"
 cover: /images/covers/ignou-vs-online-university.webp
 keywords: "ignou vs online university, ignou or online degree, ignou term end exam kerala, ignou regional centre kerala, online degree proctored exam, ignou vs private university, is ignou degree valid, distance vs online degree kerala"

@@ -4,7 +4,7 @@ seoTitle: "SGOU Admission 2027: Courses, Recognition, Centres"
 excerpt: "Kerala's own open university offers distance UG and PG programmes through centres across the state. Here is what SGOU offers, how to check its recognition, when admissions open, and how it compares with out-of-state online universities."
 description: "SGOU admission 2027: Sreenarayanaguru Open University's programmes, how to check UGC-DEB recognition, its centres, and how it compares for Kerala adults."
 category: Admissions
-date: 2026-12-24
+date: 2026-12-23
 author: "GetMyDegree Academic Team"
 cover: /images/covers/sgou-open-university-kerala-guide.webp
 keywords: "sgou admission 2027, sreenarayanaguru open university, sgou courses, sgou ugc deb recognition, sgou learner support centre, kerala open university distance degree, sgou vs online university, sgou kollam"

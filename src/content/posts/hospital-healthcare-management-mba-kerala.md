@@ -4,7 +4,7 @@ seoTitle: "Hospital Management MBA in Kerala: Careers and Fit"
 excerpt: "A hospital and healthcare management MBA prepares you to run the non-clinical side of a hospital: operations, quality, insurance desks and staff. Who it suits in Kerala, the roles it leads to, and what to check before enrolling."
 description: "Hospital management MBA in Kerala: the healthcare management specialisation, hospital roles in operations, quality, NABH and TPA work, and who it suits."
 category: Study advice
-date: 2026-12-22
+date: 2026-12-21
 author: "GetMyDegree Academic Team"
 cover: /images/covers/hospital-healthcare-management-mba-kerala.webp
 keywords: "hospital management mba kerala, healthcare management mba kerala, mba hospital administration kerala, online mba healthcare management, hospital administration jobs kerala, nabh quality jobs, mba for nurses kerala"

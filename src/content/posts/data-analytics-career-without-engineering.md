@@ -4,7 +4,7 @@ seoTitle: "Data Analytics Career Without Engineering: BCA, B.Sc, B.Com"
 excerpt: "You do not need a B.Tech to work in data analytics. A BCA, B.Sc or B.Com, plus Excel, SQL, a dashboard tool and a small portfolio, is a realistic route into MIS and analyst roles in Kerala."
 description: "Data analytics career for non engineering graduates: the BCA, B.Sc and B.Com routes, the skills to learn, portfolio projects and where the jobs are in Kerala."
 category: Study advice
-date: 2026-12-30
+date: 2026-12-29
 author: "GetMyDegree Academic Team"
 cover: /images/covers/data-analytics-career-without-engineering.webp
 keywords: "data analytics career non engineering, data analyst without btech, bca for data analytics, bcom to data analyst, bsc statistics data analyst, mis executive kerala, data analyst jobs kerala, power bi sql excel skills"

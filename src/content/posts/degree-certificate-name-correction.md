@@ -4,7 +4,7 @@ seoTitle: "Name Correction in Degree Certificate: Kerala Guide"
 excerpt: "Why the SSLC is the base record, how Kerala universities correct names and dates of birth through the examination wing, when you need a gazette notification, and why to fix it before Gulf attestation or Kerala PSC verification."
 description: "Name correction in degree certificate for Kerala graduates: the SSLC as base record, gazette notification, affidavits, the university route and timing."
 category: Recognition
-date: 2026-12-27
+date: 2026-12-26
 author: "GetMyDegree Academic Team"
 cover: /images/covers/degree-certificate-name-correction.webp
 keywords: "name correction in degree certificate, date of birth correction degree certificate, kerala university name change, calicut university name correction, gazette name change kerala degree, sslc name mismatch degree, name mismatch certificate attestation"

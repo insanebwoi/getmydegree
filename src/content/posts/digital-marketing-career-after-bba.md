@@ -4,7 +4,7 @@ seoTitle: "Digital Marketing Career After BBA, B.Com or BA"
 excerpt: "Digital marketing hires on skills and proof of results more than on the name of your degree. How a BBA, B.Com or BA graduate in Kerala can pick a role, use free certifications and build a real portfolio."
 description: "Digital marketing career after BBA, B.Com or BA: the main roles, free Google, Meta and HubSpot learning, building a portfolio and the Kerala agency scene."
 category: Study advice
-date: 2026-12-31
+date: 2026-12-30
 author: "GetMyDegree Academic Team"
 cover: /images/covers/digital-marketing-career-after-bba.webp
 keywords: "digital marketing career after bba, digital marketing jobs kerala, digital marketing after bcom, digital marketing after ba, free digital marketing certifications, google skillshop certification, hubspot academy certification, freelance digital marketing kerala"

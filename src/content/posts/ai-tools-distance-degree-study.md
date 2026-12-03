@@ -4,7 +4,7 @@ seoTitle: "AI Tools for Distance Learning Students: Honest Use"
 excerpt: "ChatGPT, Claude, Gemini and Google's notebook tool can help a working student revise faster, as long as you use them on your own course material and never to write what you submit."
 description: "AI tools for distance learning students: how to use ChatGPT, Claude, Gemini and NotebookLM to revise honestly, and where it becomes malpractice in exams."
 category: Study advice
-date: 2026-12-16
+date: 2026-12-15
 author: "GetMyDegree Academic Team"
 cover: /images/covers/ai-tools-distance-degree-study.webp
 keywords: "ai tools for distance learning students, chatgpt for distance education, notebooklm for study, gemini notebook for students, ai revision in malayalam, ugc plagiarism regulations 2018, ai in online proctored exams, academic integrity ai"

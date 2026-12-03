@@ -4,7 +4,7 @@ seoTitle: "Career Change at 30 in India: The Online Degree Route"
 excerpt: "A career change in your thirties is realistic in Kerala if you choose the target role first, pick the degree that role asks for, and add one practical skill alongside it. Here is how to plan it."
 description: "Career change at 30 in India: realistic paths for Kerala adults aged 30 to 35, choosing a degree that fits the target role, certifications, money and timeline."
 category: Study advice
-date: 2026-12-29
+date: 2026-12-28
 author: "GetMyDegree Academic Team"
 cover: /images/covers/career-change-at-30-online-degree.webp
 keywords: "career change at 30 india, career change at 35 kerala, online degree for career change, new career after gulf return, career change for homemakers kerala, degree for career switch, change career without quitting job"

@@ -4,7 +4,7 @@ seoTitle: "One-Year PG by Distance or Online: UGC Rule 2026"
 excerpt: "A UGC circular of July 2026 lets universities entitled to run two-year distance and online master's programmes offer a one-year version to four-year honours graduates. Who qualifies, who does not, and what to check."
 description: "One year PG distance UGC 2026: who qualifies for a one-year master's in ODL or online mode, why three-year graduates still need two years, and what to check."
 category: Study advice
-date: 2026-12-14
+date: 2026-12-13
 author: "GetMyDegree Academic Team"
 cover: /images/covers/one-year-pg-distance-ugc-2026.webp
 keywords: "one year pg distance ugc 2026, one year pg after four year degree, one year ma online, ugc circular one year pg odl, two year pg after three year degree, one year mcom distance, fyugp one year pg"

@@ -4,7 +4,7 @@ seoTitle: "MBA After BBA or Job First? How to Decide"
 excerpt: "Going straight into an MBA after a BBA keeps the momentum going. Working two or three years first gives the MBA something to build on. An online MBA lets you do both. Here is how to weigh it."
 description: "MBA after BBA or job first? The trade-offs of studying straight on vs working 2–3 years, how an online MBA combines both, and entrance tests and placements."
 category: Study advice
-date: 2026-12-10
+date: 2026-12-09
 author: "GetMyDegree Academic Team"
 cover: /images/covers/mba-after-bba-or-job-first.webp
 keywords: "mba after bba or job, mba after bba, job after bba or mba, should i do mba right after bba, work experience before mba, online mba after bba, bba graduate career kerala"

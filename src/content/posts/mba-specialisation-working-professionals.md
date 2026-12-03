@@ -4,7 +4,7 @@ seoTitle: "Best MBA Specialisation for Working Professionals"
 excerpt: "For a working professional, the best MBA specialisation is usually the one closest to your current job or the role you want next. How HR, Finance, Marketing, Operations and Business Analytics map to Kerala jobs."
 description: "Best MBA specialisation for working professionals: how HR, Finance, Marketing, Operations and Business Analytics match your current role and Kerala's employers."
 category: Study advice
-date: 2026-12-08
+date: 2026-12-07
 author: "GetMyDegree Academic Team"
 cover: /images/covers/mba-specialisation-working-professionals.webp
 keywords: "best mba specialisation for working professionals, mba specialisation for working professionals kerala, mba hr or finance, mba operations vs marketing, business analytics mba working professionals, dual specialisation mba, which mba specialisation is best"

@@ -4,7 +4,7 @@ seoTitle: "KAS Exam Eligibility: Degree, Streams and Age Limits"
 excerpt: "Every KAS stream needs a bachelor's degree in any subject from a recognised university. What the three streams are, the age limits in the last notification, whether a distance degree counts, and how to time your degree."
 description: "KAS exam eligibility and your degree: the three KAS streams, the graduation rule, age limits as per the last Kerala PSC notification, and distance degrees."
 category: Recognition
-date: 2027-01-02
+date: 2026-12-31
 author: "GetMyDegree Academic Team"
 cover: /images/covers/kas-exam-degree-eligibility.webp
 keywords: "kas exam eligibility degree, kerala administrative service eligibility, kas age limit, kas stream 1 2 3, kas distance degree, kas qualification kerala psc, kas notification, kas for government employees"

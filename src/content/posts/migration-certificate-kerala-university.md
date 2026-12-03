@@ -4,7 +4,7 @@ seoTitle: "Migration Certificate: Calicut and Kerala University"
 excerpt: "When a migration certificate is actually needed, when it is not, and how Kerala University, Calicut, MG and Kannur issue it, with the documents to keep ready and the delays to plan for."
 description: "Migration certificate from Calicut or Kerala University: when you need one, when you don't, how MG and Kannur issue it, the documents and how long it takes."
 category: Admissions
-date: 2026-12-05
+date: 2026-12-04
 author: "GetMyDegree Academic Team"
 cover: /images/covers/migration-certificate-kerala-university.webp
 keywords: "migration certificate calicut university, migration certificate kerala university, migration certificate mg university, kannur university migration certificate, migration certificate for distance degree, how to get migration certificate kerala, migration certificate for credit transfer"

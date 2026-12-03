@@ -4,7 +4,7 @@ seoTitle: "B.Ed After a Distance Degree in Kerala: Eligibility"
 excerpt: "The NCTE rules ask for a degree with at least 50% marks, not a campus degree. But B.Ed admission in Kerala runs on each university's prospectus. Here is what the rules say and exactly what to check."
 description: "B.Ed eligibility with a distance degree in Kerala: the NCTE 50% rule, what Kerala university prospectuses ask for, distance B.Ed, ITEP and the one-year B.Ed."
 category: Admissions
-date: 2026-12-23
+date: 2026-12-22
 author: "GetMyDegree Academic Team"
 cover: /images/covers/bed-after-distance-degree-kerala.webp
 keywords: "b.ed eligibility distance degree kerala, can i do b.ed after distance degree, b.ed after private degree kerala, b.ed eligibility 50 percent ncte, ignou b.ed eligibility, one year b.ed 2026, itep four year b.ed"

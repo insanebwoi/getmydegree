@@ -4,7 +4,7 @@ seoTitle: "Recognition of Prior Learning: UGC Credits Explained"
 excerpt: "The UGC's 2025 guidelines let universities assess what you learned at work and award academic credits for it. Here is how Recognition of Prior Learning is meant to work, its limits, and why it depends on your university."
 description: "Recognition of prior learning UGC credits: what the 2025 RPL guidelines allow, how work experience may be assessed, the limits, and what to ask your university."
 category: Admissions
-date: 2026-12-15
+date: 2026-12-14
 author: "GetMyDegree Academic Team"
 cover: /images/covers/recognition-of-prior-learning-credits.webp
 keywords: "recognition of prior learning ugc credits, rpl ugc guidelines 2025, work experience credits degree india, national credit framework ncrf, rpl assessment university, prior learning credits distance degree, credits for experience kerala"

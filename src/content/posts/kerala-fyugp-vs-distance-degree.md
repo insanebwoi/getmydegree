@@ -4,7 +4,7 @@ seoTitle: "Kerala Four-Year Degree vs Distance Degree"
 excerpt: "Kerala's colleges moved to a four-year undergraduate programme in 2024. Here is how it works, what the three-year exit gives you, and when a three-year distance or online degree is the better fit for a working adult."
 description: "Four year degree Kerala vs distance degree: how the FYUGP exit, honours and research options work, and when a three-year distance degree suits working adults."
 category: Study advice
-date: 2026-12-13
+date: 2026-12-12
 author: "GetMyDegree Academic Team"
 cover: /images/covers/kerala-fyugp-vs-distance-degree.webp
 keywords: "four year degree kerala vs distance degree, kerala fyugp, fyugp exit after three years, honours with research kerala, four year undergraduate programme kerala, fyugp for working adults, distance degree kerala 2027"

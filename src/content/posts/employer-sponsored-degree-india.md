@@ -4,7 +4,7 @@ seoTitle: "Company Sponsored Degree in India: How to Ask"
 excerpt: "Many employers will pay for part or all of a degree if you ask the right way at the right time. What to put in your request, what to check in a bond or clawback clause, and how tax fits in."
 description: "Company sponsored degree in India: how to ask for sponsorship or reimbursement, bond and clawback clauses, timing, tax and Kerala government rules."
 category: Fees
-date: 2026-12-17
+date: 2026-12-16
 author: "GetMyDegree Academic Team"
 cover: /images/covers/employer-sponsored-degree-india.webp
 keywords: "company sponsored degree india, employer sponsored mba india, education reimbursement policy india, how to ask employer to pay for degree, training bond clawback clause, study leave for employees india, employer paid education tax india"

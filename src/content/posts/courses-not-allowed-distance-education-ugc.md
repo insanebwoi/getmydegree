@@ -4,7 +4,7 @@ seoTitle: "Courses Not Allowed in Distance Education: UGC List"
 excerpt: "Engineering, medicine, law, nursing and a dozen other fields cannot be studied by distance or online mode in India. Here is the UGC list, the 2025 bar on psychology and allied health, and how to check any programme."
 description: "Courses not allowed in distance education under UGC rules: engineering, medicine, law, nursing, the 2025 psychology bar, and a quick way to check any programme."
 category: Recognition
-date: 2026-12-06
+date: 2026-12-05
 author: "GetMyDegree Academic Team"
 cover: /images/covers/courses-not-allowed-distance-education-ugc.webp
 keywords: "courses not allowed in distance education ugc, ugc prohibited programmes odl, distance psychology ugc ban, online courses not allowed ugc, can i do llb by distance, distance nursing valid, ugc odl online regulations 2020, allowed distance degree subjects"

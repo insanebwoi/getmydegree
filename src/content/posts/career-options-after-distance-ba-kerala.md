@@ -4,7 +4,7 @@ seoTitle: "Jobs After a Distance BA in Kerala: Career Options"
 excerpt: "A distance BA leads to more jobs than people expect: PSC degree-level posts, teaching through a B.Ed, content and translation work, banking exams, NGOs, tourism and further study. Here is how each route works."
 description: "Jobs after BA distance education in Kerala: PSC posts, teaching via B.Ed, content and translation, banking exams, NGO work, tourism and PG routes that follow."
 category: Study advice
-date: 2026-12-09
+date: 2026-12-08
 author: "GetMyDegree Academic Team"
 cover: /images/covers/career-options-after-distance-ba-kerala.webp
 keywords: "jobs after ba distance education kerala, career options after ba, distance ba jobs, ba graduate jobs kerala, what to do after ba, ba english career kerala, ba malayalam career options"

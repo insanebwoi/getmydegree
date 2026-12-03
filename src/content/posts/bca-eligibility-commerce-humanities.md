@@ -4,7 +4,7 @@ seoTitle: "BCA Eligibility for Commerce and Humanities Students"
 excerpt: "Whether a Plus Two in commerce or humanities, without maths, qualifies you for a BCA depends on the university. Here is how the rules differ, what bridge courses do, and how to check before you apply."
 description: "BCA eligibility for commerce students and humanities students: which universities accept any Plus Two stream, which ask for maths, and how bridge courses work."
 category: Admissions
-date: 2026-12-20
+date: 2026-12-19
 author: "GetMyDegree Academic Team"
 cover: /images/covers/bca-eligibility-commerce-humanities.webp
 keywords: "bca eligibility commerce students, can commerce students do bca, bca without maths, bca after humanities, bca eligibility plus two, bca bridge course maths, online bca eligibility kerala"

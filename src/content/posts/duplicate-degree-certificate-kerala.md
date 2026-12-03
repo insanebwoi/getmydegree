@@ -4,7 +4,7 @@ seoTitle: "Duplicate Degree Certificate from a Kerala University"
 excerpt: "The steps for a lost or damaged degree certificate in Kerala: police report, newspaper notice, affidavit and application, how Kerala University, Calicut and others differ, and what to use while you wait."
 description: "Duplicate degree certificate from a Kerala university: police report, newspaper notice, affidavit, how Kerala University and Calicut differ, and stopgaps."
 category: Recognition
-date: 2026-12-28
+date: 2026-12-27
 author: "GetMyDegree Academic Team"
 cover: /images/covers/duplicate-degree-certificate-kerala.webp
 keywords: "duplicate degree certificate kerala university, lost degree certificate kerala, calicut university duplicate degree certificate, duplicate certificate affidavit kerala, damaged degree certificate replacement, newspaper advertisement lost certificate, lost certificate police report kerala"

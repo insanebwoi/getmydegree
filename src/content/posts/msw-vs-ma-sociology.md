@@ -4,7 +4,7 @@ seoTitle: "MSW vs MA Sociology: Which Master's to Choose?"
 excerpt: "An MSW trains you to practise social work through supervised field work. An MA Sociology trains you to study society through theory and research. Here is where each leads, and who should pick which."
 description: "MSW vs MA sociology: professional practice with field work against an academic subject, the careers each leads to, distance options, and who should pick which."
 category: Study advice
-date: 2026-12-21
+date: 2026-12-20
 author: "GetMyDegree Academic Team"
 cover: /images/covers/msw-vs-ma-sociology.webp
 keywords: "msw vs ma sociology, difference between msw and ma sociology, msw or ma sociology which is better, ma sociology career options, msw career kerala, sociology for net and upsc, distance msw or ma sociology"

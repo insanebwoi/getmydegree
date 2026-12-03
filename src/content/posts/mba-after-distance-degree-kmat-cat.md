@@ -4,7 +4,7 @@ seoTitle: "MBA After a Distance Degree: KMAT and CAT Eligibility"
 excerpt: "A distance or online bachelor's degree from a recognised university generally makes you eligible for an MBA. What KMAT Kerala, CAT and CMAT ask for, and the Kerala eligibility certificate step many people miss."
 description: "MBA after distance degree eligibility in Kerala: how UGC equivalence works, KMAT Kerala, CAT and CMAT rules on marks, and the eligibility certificate step."
 category: Admissions
-date: 2026-12-18
+date: 2026-12-17
 author: "GetMyDegree Academic Team"
 cover: /images/covers/mba-after-distance-degree-kmat-cat.webp
 keywords: "mba after distance degree eligibility kerala, mba after distance ba, mba after distance bcom, kmat eligibility distance degree, cat eligibility distance degree, cmat eligibility, kerala university eligibility certificate mba"

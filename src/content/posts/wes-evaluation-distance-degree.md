@@ -4,7 +4,7 @@ seoTitle: "WES Evaluation of an Indian Distance Degree"
 excerpt: "What WES is, why Canada's Express Entry needs an ECA, how WES treats Indian three-year degrees and the documents it wants, how the UK's UK ENIC compares, and how to get transcripts from Kerala universities."
 description: "WES evaluation for an Indian distance degree: the ECA for Express Entry, documents, three-year degrees, the UK ENIC route, and Kerala transcript tips."
 category: Recognition
-date: 2027-01-03
+date: 2027-01-02
 author: "GetMyDegree Academic Team"
 cover: /images/covers/wes-evaluation-distance-degree.webp
 keywords: "wes evaluation distance degree india, wes eca for indian degree, wes evaluation for express entry, wes three year bachelor degree india, wes documents from kerala university, uk enic statement of comparability indian degree, distance degree canada immigration"

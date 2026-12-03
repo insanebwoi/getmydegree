@@ -4,7 +4,7 @@ seoTitle: "Degree Certificate on DigiLocker and NAD Explained"
 excerpt: "How the National Academic Depository and DigiLocker hold your degree and mark lists, how to find them, how ABC and APAAR IDs fit in, what the law says about their validity, and what to do if your university has not uploaded yours."
 description: "Degree certificate on DigiLocker: how the NAD works, how to find your degree, ABC and APAAR links, legal validity, and what to do if it isn't uploaded."
 category: Recognition
-date: 2026-12-26
+date: 2026-12-25
 author: "GetMyDegree Academic Team"
 cover: /images/covers/degree-certificate-digilocker-nad.webp
 keywords: "degree certificate digilocker, national academic depository, nad digilocker degree, digilocker marksheet download, is digilocker certificate valid, degree not showing in digilocker, apaar id digilocker, kerala university digilocker"
