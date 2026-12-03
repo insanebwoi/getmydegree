@@ -5,6 +5,7 @@ excerpt: "When a distance Master of Social Work counts for NGO, CSR and governme
 description: "Is a distance MSW valid in Kerala? When it counts for NGO, CSR and government social work jobs, how field work fits in, and the checks to run first."
 category: Recognition
 date: 2026-11-04
+updated: 2026-12-03
 author: "GetMyDegree Academic Team"
 cover: /images/covers/distance-msw-kerala.webp
 keywords: "distance msw kerala, msw distance education valid, online msw kerala, msw jobs kerala, master of social work distance mode"
@@ -16,7 +17,9 @@ A distance MSW is valid for most social work jobs when it comes from a UGC-recog
 
 This is the right first question, because UGC rules do not allow every subject at a distance. The UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020, and the public notices issued under them, list programmes that may not be offered in distance or online mode. Those lists name fields such as engineering, medicine, nursing, pharmacy, law, architecture, physiotherapy and agriculture.
 
-At the time of writing, social work does not appear on those prohibited lists, and several recognized universities, including open universities, run MSW programmes in distance mode with field work built in. The lists are revised from time to time, though, so check the UGC's current notice and, above all, the DEB entitlement for the specific MSW programme and your academic session.
+Social work needs more care since 2025. In July 2025 the UGC stopped universities from offering programmes covered by the National Commission for Allied and Healthcare Professions (NCAHP) Act, 2021 in distance and online mode. Coverage of that decision names psychology, microbiology, food and nutrition science, biotechnology and clinical nutrition, not social work. However, the Act's schedule of allied and healthcare professions includes social workers, among them clinical, psychiatric and medical social workers, and we have not found an official clarification of how the ban applies to the MSW.
+
+Several recognized universities, including open universities, still list MSW programmes in distance mode with field work built in. Before you enrol, search the UGC-DEB portal for that exact MSW programme, in your mode and for your academic session, and ask the university in writing whether any specialisation you want is affected. Be especially careful with a medical or psychiatric social work specialisation by distance. Our comparison of [MSW and MA Sociology](/blog/msw-vs-ma-sociology) covers this in more detail.
 
 Where the entitlement is in place, the 2020 regulations treat the distance MSW as equivalent to an MSW earned on campus.
 
@@ -44,7 +47,7 @@ The exact hours and format are set by each university. Ask for them in writing b
 
 **Government schemes and projects.** Many state and central schemes in areas such as child protection, women and child development, health and social justice recruit social workers on contract through implementing agencies. The notification sets the qualification; read it for any reference to a regular course or a particular specialisation.
 
-**Health and counselling settings.** Hospitals, de-addiction centres and counselling services employ social workers. Some of these roles ask for a specific specialisation, such as medical and psychiatric social work, so check that your programme offers it.
+**Health and counselling settings.** Hospitals, de-addiction centres and counselling services employ social workers. Some of these roles ask for a specific specialisation, such as medical and psychiatric social work, so check that your programme offers it. In distance or online mode, these two specialisations are where the 2025 UGC rules are least clear, so confirm them with the university in writing.
 
 **Schools and educational institutions.** Student welfare and counselling roles in some institutions.
 
