@@ -37,6 +37,7 @@ Ten programmes across engineering, commerce, management, technology, humanities,
 
 ## Guides
 
+- [B.Tech AI and Data Science: scope, syllabus and who should take it](https://getmydegreeedu.com/blog/btech-ai-data-science-scope)
 - [Part-time and evening B.Tech in Kerala: what still exists in 2026](https://getmydegreeedu.com/blog/part-time-btech-kerala)
 - [Working with a diploma? Four honest routes to a B.Tech](https://getmydegreeedu.com/blog/diploma-holder-btech-while-working)
 - [Diploma vs B.Tech: what changes in grade, promotion and career](https://getmydegreeedu.com/blog/diploma-vs-btech-salary-promotion)
