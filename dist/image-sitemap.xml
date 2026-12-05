@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://getmydegreeedu.com/blog/btech-mechanical-ev-scope</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/btech-mechanical-ev-scope.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://getmydegreeedu.com/blog/courses-not-allowed-distance-education-ugc</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/courses-not-allowed-distance-education-ugc.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://getmydegreeedu.com/blog/btech-civil-engineering-kerala-scope</loc>
     <image:image>
       <image:loc>https://getmydegreeedu.com/images/covers/btech-civil-engineering-kerala-scope.webp</image:loc>
