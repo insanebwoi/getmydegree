@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://getmydegreeedu.com/blog/btech-gulf-engineer-jobs</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/btech-gulf-engineer-jobs.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://getmydegreeedu.com/blog/infopark-technopark-jobs-bcom-bba</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/infopark-technopark-jobs-bcom-bba.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://getmydegreeedu.com/blog/distance-degree-background-verification</loc>
     <image:image>
       <image:loc>https://getmydegreeedu.com/images/covers/distance-degree-background-verification.webp</image:loc>
