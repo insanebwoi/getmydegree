@@ -37,6 +37,8 @@ Ten programmes across engineering, commerce, management, technology, humanities,
 
 ## Guides
 
+- [Using AI tools like ChatGPT and NotebookLM honestly for distance-degree study](https://getmydegreeedu.com/blog/ai-tools-distance-degree-study)
+- [GATE after B.Tech: M.Tech, PSU jobs and what working engineers should know](https://getmydegreeedu.com/blog/btech-gate-psu-jobs)
 - [Left your B.Tech midway? How to finish it in Kerala](https://getmydegreeedu.com/blog/btech-dropout-complete-kerala)
 - [Can your work experience count as credits? Recognition of Prior Learning explained](https://getmydegreeedu.com/blog/recognition-of-prior-learning-credits)
 - [Fake B.Tech certificates and 'one-sitting' degrees: how agents trap Kerala workers](https://getmydegreeedu.com/blog/fake-btech-certificate-agents)
