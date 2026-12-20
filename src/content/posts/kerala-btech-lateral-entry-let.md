@@ -22,7 +22,7 @@ You complete the remaining six semesters, with the same labs, project and examin
 
 ## Who can write the Kerala LET?
 
-Holders of a diploma in engineering, a D.Voc, or a B.Sc can apply, subject to the minimum marks set in the prospectus for the year. The 2025-26 prospectus described eligible diplomas as a minimum three-year diploma, a two-year lateral-entry diploma, or a three-year D.Voc in the same or an allied sector.
+Holders of a diploma in engineering, a D.Voc, or a B.Sc can apply, subject to the minimum marks set in the prospectus for the year. The 2025-26 prospectus accepted a minimum three-year diploma, or a two-year lateral-entry diploma, in any branch of engineering and technology with 45% marks (40% for reserved categories); a B.Sc with 45% and Mathematics at Plus Two; or a three-year D.Voc in the same or an allied sector.
 
 For reference, KTU's working-professional notice and college pages for 2026 set these conditions:
 
@@ -48,13 +48,13 @@ The 2026 LET was held on 13 June 2026. The 2027 notification has not been publis
 
 For the 2026 test, the minimum qualifying mark was reported as 15% for the general category, with a lower figure for reserved categories. Qualifying only puts you on the rank list; a higher score gives you a better rank and a wider choice of colleges and branches.
 
-The test pattern, syllabus and marking scheme are set out in the prospectus. Read that section first when the 2027 notification comes out, and prepare from it rather than from coaching-centre summaries.
+The test pattern, syllabus and marking scheme are set out in the prospectus. In 2025-26 it was a two-hour, objective-type test answered on an OMR sheet, with no negative marking. Read that section first when the 2027 notification comes out, and prepare from it rather than from coaching-centre summaries.
 
 ## Does my diploma branch have to match the B.Tech branch?
 
-Usually it has to be the same or an allied branch. The 2025-26 prospectus spoke of diplomas "in the same or allied sector", so a mechanical diploma normally leads to B.Tech Mechanical, an electrical diploma to Electrical and Electronics, and so on.
+Not for diploma holders, going by the most recent rules. The 2025-26 prospectus accepted a diploma in any branch of engineering and technology, and said diploma and B.Sc holders "will be admitted to any branch of B.Tech, subject to having qualified in the respective Lateral Entry Test". The same-or-allied rule applied only to D.Voc holders. Universities offer bridge courses for students coming from a different background.
 
-If you hold a diploma in a branch that is not offered near you, or want to switch fields, check the allied-branch table in the current prospectus before you list your options. Do not assume you can switch to an unrelated branch through lateral entry.
+Being allowed to switch is not the same as it being wise. Your diploma covers much of the first year of its own branch, so continuing in that branch is usually the easier B.Tech, and it builds on the work you already do. If you do want to change fields, check the 2027 prospectus when it comes out, since the rules can change from year to year. Our guide to [which B.Tech branch your diploma leads to](/blog/polytechnic-diploma-to-btech-branch) goes through the choice branch by branch.
 
 ## Can I do lateral entry while working?
 

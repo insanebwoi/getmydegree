@@ -689,8 +689,8 @@ export const schedule: ScheduledPost[] = [
     alt: 'Get My Degree cover: 30 questions about B.Tech for working professionals in Kerala, answered',
   },
   /* The general run: 30 days on degrees for working adults in Kerala,
-     4 Dec 2026 to 2 Jan 2027, published alongside the B.Tech run until
-     it ends on 23 Dec. */
+     4 Dec 2026 to 2 Jan 2027, published alongside the B.Tech run and its
+     extension (days 123-132), so two articles go out each morning. */
   {
     day: 93,
     slug: 'migration-certificate-kerala-university',
@@ -900,6 +900,78 @@ export const schedule: ScheduledPost[] = [
     date: '2027-01-02',
     image: cover('wes-evaluation-distance-degree'),
     alt: 'Get My Degree cover: Moving to Canada or the UK with an Indian distance degree: WES evaluation explained',
+  },
+  /* The B.Tech run, extended: 10 more engineering articles, 24 Dec 2026
+     to 2 Jan 2027, KEAM first, alongside the general run. */
+  {
+    day: 123,
+    slug: 'keam-2027-preparation',
+    date: '2026-12-24',
+    image: cover('keam-2027-preparation'),
+    alt: 'Get My Degree cover: KEAM 2027: a preparation plan for the months before the exam',
+  },
+  {
+    day: 124,
+    slug: 'btech-admission-calendar-2027-kerala',
+    date: '2026-12-25',
+    image: cover('btech-admission-calendar-2027-kerala'),
+    alt: 'Get My Degree cover: The 2027 B.Tech admission calendar for Kerala: KEAM, LET and working-professional dates to watch',
+  },
+  {
+    day: 125,
+    slug: 'kerala-psc-jobs-for-btech-graduates',
+    date: '2026-12-26',
+    image: cover('kerala-psc-jobs-for-btech-graduates'),
+    alt: 'Get My Degree cover: Kerala PSC jobs for B.Tech graduates, beyond Assistant Engineer',
+  },
+  {
+    day: 126,
+    slug: 'polytechnic-diploma-to-btech-branch',
+    date: '2026-12-27',
+    image: cover('polytechnic-diploma-to-btech-branch'),
+    alt: 'Get My Degree cover: Your polytechnic diploma and the B.Tech branch it leads to',
+  },
+  {
+    day: 127,
+    slug: 'btech-after-30-working-professionals',
+    date: '2026-12-28',
+    image: cover('btech-after-30-working-professionals'),
+    alt: 'Get My Degree cover: A B.Tech after 30: is it worth it for working professionals?',
+  },
+  {
+    day: 128,
+    slug: 'govt-aided-self-financing-btech-college-kerala',
+    date: '2026-12-29',
+    image: cover('govt-aided-self-financing-btech-college-kerala'),
+    alt: 'Get My Degree cover: Government, aided or self-financing: choosing a B.Tech college in Kerala',
+  },
+  {
+    day: 129,
+    slug: 'btech-cyber-security-scope',
+    date: '2026-12-30',
+    image: cover('btech-cyber-security-scope'),
+    alt: 'Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it',
+  },
+  {
+    day: 130,
+    slug: 'btech-robotics-mechatronics-scope',
+    date: '2026-12-31',
+    image: cover('btech-robotics-mechatronics-scope'),
+    alt: 'Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained',
+  },
+  {
+    day: 131,
+    slug: 'btech-education-loan-scholarship-kerala',
+    date: '2027-01-01',
+    image: cover('btech-education-loan-scholarship-kerala'),
+    alt: 'Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala',
+  },
+  {
+    day: 132,
+    slug: 'ktu-exams-credits-grading-explained',
+    date: '2027-01-02',
+    image: cover('ktu-exams-credits-grading-explained'),
+    alt: 'Get My Degree cover: How KTU exams, credits and grading work: a guide for new B.Tech students',
   },
 ]
 

@@ -31,7 +31,7 @@ You need an accepted qualification, a year of full-time work, and an employer wh
 - **Employment**: at least one year of continuous full-time employment in a registered organisation, supported by an Employment Certificate from your employer.
 - **Age**: there is no upper age limit.
 
-A diploma in a branch close to the B.Tech branch you want is the usual case. If your diploma and the offered branch do not match, ask the college in writing whether you are eligible before you apply.
+Under the 2025-26 lateral entry prospectus, a diploma in any branch of engineering and technology was accepted for any B.Tech branch once you qualify in the LET. Most working students still choose the branch that matches their diploma and their job, since that is the easier course to keep up with. Working-professional seats exist only in some branches at each college, so confirm the branch and your eligibility with the college in writing before you apply.
 
 ## Do I need to write the LET?
 

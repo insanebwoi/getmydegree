@@ -414,6 +414,46 @@ export const guideCourses: Record<string, { codes: string[]; label: string }> = 
     codes: ['B.Tech', 'BCA', 'B.Sc', 'MCA'],
     label: 'The valid B.Tech route, and degrees you can take by distance',
   },
+  'keam-2027-preparation': {
+    codes: ['B.Tech', 'BCA', 'B.Sc'],
+    label: 'The B.Tech, and the degrees to keep as a back-up',
+  },
+  'btech-admission-calendar-2027-kerala': {
+    codes: ['B.Tech', 'MCA', 'MBA'],
+    label: 'The B.Tech, and where engineers go next',
+  },
+  'kerala-psc-jobs-for-btech-graduates': {
+    codes: ['B.Tech', 'MBA'],
+    label: 'The degree these posts ask for',
+  },
+  'polytechnic-diploma-to-btech-branch': {
+    codes: ['B.Tech', 'BCA', 'B.Sc'],
+    label: 'The B.Tech your diploma leads to',
+  },
+  'btech-after-30-working-professionals': {
+    codes: ['B.Tech', 'BCA', 'MBA'],
+    label: 'The working-professional B.Tech, and the alternatives',
+  },
+  'govt-aided-self-financing-btech-college-kerala': {
+    codes: ['B.Tech'],
+    label: 'The B.Tech for working professionals',
+  },
+  'btech-cyber-security-scope': {
+    codes: ['B.Tech', 'BCA', 'MCA'],
+    label: 'Routes into a security career',
+  },
+  'btech-robotics-mechatronics-scope': {
+    codes: ['B.Tech', 'MCA'],
+    label: 'The B.Tech, and where it continues',
+  },
+  'btech-education-loan-scholarship-kerala': {
+    codes: ['B.Tech'],
+    label: 'The B.Tech for working professionals',
+  },
+  'ktu-exams-credits-grading-explained': {
+    codes: ['B.Tech'],
+    label: 'The KTU B.Tech for working professionals',
+  },
   'distance-btech-kerala': {
     codes: ['B.Tech', 'BCA', 'B.Sc', 'MCA'],
     label: 'The valid engineering route, and the alternatives by distance',

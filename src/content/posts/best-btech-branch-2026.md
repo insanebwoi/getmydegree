@@ -33,7 +33,7 @@ Here is a plain comparison. It describes the kind of work each branch leads to, 
 | Mechanical | Mechanical, automobile (check LET rules) | Manufacturing, design, maintenance, HVAC, EV | Departmental and PSU posts | Changing with EVs and automation |
 | Civil | Civil engineering | Construction, roads, water, site supervision | Kerala PSC AE (Civil), PWD and local bodies | Steady with infrastructure |
 
-The "diploma that usually maps to it" column is a general pattern. The exact branch eligibility for each diploma is set in the lateral entry prospectus every year, so check it for the cycle you apply in.
+The "diploma that usually maps to it" column shows the diploma that builds most directly on each branch. It is not a restriction: the 2025-26 lateral entry prospectus accepted a diploma in any engineering branch for any B.Tech branch once you qualify in the LET. Staying in your own field is still the easier course for most people. Check the prospectus for the cycle you apply in, since the rules can change.
 
 ## Is CSE still the best branch for jobs?
 

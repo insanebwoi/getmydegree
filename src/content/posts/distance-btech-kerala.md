@@ -55,7 +55,7 @@ Because these conditions change from year to year and differ between institution
 
 Yes, and this is the most common route for working professionals in Kerala. Holders of a three-year polytechnic diploma in engineering can be admitted directly into the second year of a B.Tech through lateral entry, and finish in three years instead of four.
 
-The branch normally needs to match or be closely related to your diploma: a diploma in mechanical engineering leads to B.Tech mechanical, a diploma in electrical to electrical and electronics, and so on. Our guide to [lateral entry into a degree](/blog/lateral-entry-degree) explains how lateral entry differs from credit transfer and what to check first.
+Under the 2025-26 prospectus a diploma in any engineering branch was accepted for any B.Tech branch, once you qualify in the lateral entry test. Most people still continue in their own field, a mechanical diploma into B.Tech mechanical, an electrical diploma into electrical and electronics, because the diploma already covers much of that branch's first year. Our guide to [lateral entry into a degree](/blog/lateral-entry-degree) explains how lateral entry differs from credit transfer and what to check first.
 
 If you did not complete a diploma, the entry point is the first year, with Plus Two in Physics and Mathematics as the base eligibility.
 
