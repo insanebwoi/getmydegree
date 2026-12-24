@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://getmydegreeedu.com/blog/ignou-vs-online-university</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/ignou-vs-online-university.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://getmydegreeedu.com/blog/keam-2027-preparation</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/keam-2027-preparation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://getmydegreeedu.com/blog/btech-working-professionals-faq</loc>
     <image:image>
       <image:loc>https://getmydegreeedu.com/images/covers/btech-working-professionals-faq.webp</image:loc>
