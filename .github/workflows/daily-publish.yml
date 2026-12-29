@@ -2,8 +2,8 @@
 #
 # The site is prerendered, so the static HTML, the sitemap and the per-page
 # metadata are only ever as current as the last build. This rebuilds every
-# morning just after the release moment in `src/data/postSchedule.ts` and
-# commits the result, which is what makes the new article appear in the
+# hour, so a release moment in `src/data/postSchedule.ts` is picked up soon
+# after it passes, and commits the result, which is what makes the new article appear in the
 # sitemap and in crawlers' view of the site rather than only in a browser.
 #
 # Nothing here needs setting up. It runs on the repository's own token, with
@@ -13,11 +13,14 @@ name: Daily publish
 
 on:
   schedule:
-    # 02:30 UTC is 08:00 India time, a little after the 08:00 release moment.
-    # GitHub runs scheduled jobs on a shared queue and can be several minutes
-    # late; the articles do not depend on this being punctual, because the
-    # browser reads its own clock. This is for the static output.
-    - cron: '30 2 * * *'
+    # Every hour, though an article is due only at 08:00 India time.
+    # A single 02:30 UTC run was started 6 to 18 hours late by GitHub's shared
+    # queue (Nov-Dec 2026). Readers never noticed, since the browser reads its
+    # own clock, but until the rebuild the server answers 404 for the new
+    # article and the sitemap omits it, which is what Google sees. With hourly
+    # runs the first one to start after 08:00 publishes it. A run with nothing
+    # due changes no files and stops before committing.
+    - cron: '17 * * * *'
   # So a new article can be pushed out by hand without waiting for tomorrow.
   workflow_dispatch:
 
@@ -49,8 +52,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git add dist
-          # Most days nothing changes   no article is due, and the build is
-          # deterministic. An empty commit every morning would be noise.
+          # Most runs change nothing: no article is due, and the build is
+          # deterministic. An empty commit every hour would be noise.
           if git diff --staged --quiet; then
             echo 'No change to publish today.'
             exit 0
