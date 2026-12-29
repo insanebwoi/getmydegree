@@ -1,10 +1,10 @@
 # Content-Signal states how the pages may be used once fetched: shown in search
-# results, and quoted by AI assistants answering a question. It is a stated
+# results and quoted by AI assistants, but not used to train models. A stated
 # preference, not access control. A crawler reads only the group that names it,
 # so every group repeats the line.
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 # Query-string variants of the blog listing are filtered views of the same
@@ -16,14 +16,14 @@ Disallow: /*?category=
 # (/about.md beside /about): those are for AI tools, and duplicates in search.
 User-agent: Googlebot
 User-agent: Bingbot
-Content-Signal: search=yes, ai-input=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /*?q=
 Disallow: /*?category=
 Disallow: /*.md$
 
 User-agent: Googlebot-Image
-Content-Signal: search=yes, ai-input=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://getmydegreeedu.com/sitemap.xml
