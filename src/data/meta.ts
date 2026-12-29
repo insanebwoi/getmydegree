@@ -77,13 +77,13 @@ export const pageMeta: Record<string, PageMeta> = {
     keywords: 'contact get my degree, get my degree phone number, get my degree thrissur address, get my degree malappuram',
   },
   '/credit-transfer': {
-    title: 'Credit Transfer Degree in Kerala | Get My Degree',
+    title: 'Credit Transfer Degree in Kerala: Fees, Validity | Get My Degree',
     description:
-      'Left a degree partway through? Carry the semesters you passed to a recognized university and finish only what remains. Free assessment in Thrissur.',
+      'Is a credit transfer degree valid? See who is eligible in Kerala, how many credits transfer, fees, PSC rules and B.Tech options. Free marksheet check.',
     path: '/credit-transfer',
     image: '/images/credit-transfer/credit-transfer-banner.webp',
-    imageAlt: 'Complete your discontinued degree with credit transfer — Get My Degree',
-    keywords: 'credit transfer degree kerala, complete discontinued degree, degree credit transfer, lateral entry degree kerala',
+    imageAlt: 'Credit transfer degree in Kerala — Get My Degree',
+    keywords: 'credit transfer degree in kerala, degree credit transfer kerala, is credit transfer degree valid, credit transfer university in kerala fees, btech credit transfer kerala, complete discontinued degree',
   },
   '/privacy-policy': {
     title: 'Privacy Policy | Get My Degree',
