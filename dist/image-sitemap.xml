@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://getmydegreeedu.com/blog/data-analytics-career-without-engineering</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/data-analytics-career-without-engineering.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://getmydegreeedu.com/blog/govt-aided-self-financing-btech-college-kerala</loc>
+    <image:image>
+      <image:loc>https://getmydegreeedu.com/images/covers/govt-aided-self-financing-btech-college-kerala.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://getmydegreeedu.com/blog/btech-after-30-working-professionals</loc>
     <image:image>
       <image:loc>https://getmydegreeedu.com/images/covers/btech-after-30-working-professionals.webp</image:loc>

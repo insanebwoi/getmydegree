@@ -15,7 +15,9 @@ const ORG = `${site.url}/#organization`
 const WEBSITE = `${site.url}/#website`
 
 const organization = {
-  '@type': 'EducationalOrganization',
+  // The subtype already implies Organization, but some validators and agent
+  // tools match the type by name and do not follow the hierarchy.
+  '@type': ['Organization', 'EducationalOrganization'],
   '@id': ORG,
   name: site.name,
   legalName: 'GetMyDegree Institutions',
@@ -31,7 +33,7 @@ const organization = {
     caption: 'Get My Degree Official Logo',
     ...imageRights(),
   },
-  image: { '@id': `${site.url}/#logo` },
+  image: `${site.url}/logo.webp`,
   email: site.email,
   telephone: `+${site.phoneHref.replace(/\D/g, '')}`,
   contactPoint: centers.map((c) => ({

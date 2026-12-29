@@ -7,6 +7,8 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import TurndownService from 'turndown'
+import { gfm } from '@joplin/turndown-plugin-gfm'
 
 const root = dirname(fileURLToPath(import.meta.url))
 const template = readFileSync(resolve(root, 'dist/index.html'), 'utf-8')
@@ -20,6 +22,9 @@ const escape = (value) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;')
+
+/** Where a page's Markdown copy lives: `/about.md` beside `/about`. */
+const markdownPath = (path) => (path === '/' ? '/index.md' : `${path}.md`)
 
 function headFor(path) {
   const meta = metaFor(path)
@@ -36,6 +41,7 @@ function headFor(path) {
     `<meta name="description" content="${escape(meta.description)}" />`,
     ...(meta.keywords ? [`<meta name="keywords" content="${escape(meta.keywords)}" />`] : []),
     `<link rel="canonical" href="${url}" />`,
+    `<link rel="alternate" type="text/markdown" href="${markdownPath(path)}" />`,
     `<link rel="image_src" href="${escape(image.url)}" />`,
     `<meta name="robots" content="${robots}" />`,
     `<meta name="googlebot" content="${robots}" />`,
@@ -136,7 +142,50 @@ function preloadTagsFor(path) {
     .join('')
 }
 
+/*
+  A Markdown copy of each page, for AI tools that ask for one. It is converted
+  from the same rendered <main> a reader sees, so the two cannot say different
+  things, and a link to an unreleased article is already plain text by then.
+*/
+const turndown = new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced', bulletListMarker: '-' })
+turndown.use(gfm)
+// Controls and decoration: they do nothing in a text file.
+turndown.remove(['script', 'style', 'svg', 'form', 'button', 'iframe', 'noscript'])
+turndown.addRule('hidden', {
+  filter: (node) =>
+    node.getAttribute('aria-hidden') === 'true' ||
+    // The url in the header already says where the page sits.
+    (node.nodeName === 'NAV' && node.getAttribute('aria-label') === 'Breadcrumb') ||
+    // Shorter wording for phones, which repeats what the wide layout says.
+    /(^|\s)(sm|md|lg|xl):hidden(\s|$)/.test(node.getAttribute('class') ?? ''),
+  replacement: () => '',
+})
+// An icon link has no text of its own, only the name a screen reader reads.
+turndown.addRule('iconLink', {
+  filter: (node) => node.nodeName === 'A' && !node.textContent.trim() && !!node.getAttribute('aria-label'),
+  replacement: (_, node) => `[${node.getAttribute('aria-label')}](${node.getAttribute('href')})`,
+})
+
+function markdownFor(path, body) {
+  const main = body.match(/<main id="main">([\s\S]*)<\/main>/)?.[1]
+  if (!main) throw new Error(`No <main> to convert for ${path}`)
+  const meta = metaFor(path)
+  // Neighbouring elements are spaced apart by CSS, which a text file lacks.
+  const spaced = main.replace(/<\/(span|a|strong|p|div)>(?=<(span|a|strong)\b)/g, '$& ')
+  const text = turndown
+    .turndown(spaced)
+    // List items that held only a button, such as gallery thumbnails.
+    .replace(/^[ \t]*-[ \t]*$/gm, '')
+    // Links and images must work from wherever the file is read.
+    .replace(/\]\(\/(?!\/)/g, `](${site.url}/`)
+    .replace(/\]\(#/g, `](${canonical(meta)}#`)
+    .replace(/^[ \t]+$/gm, '')
+    .replace(/\n{3,}/g, '\n\n')
+  return `---\ntitle: ${JSON.stringify(fullTitle(meta))}\ndescription: ${JSON.stringify(meta.description)}\nurl: ${canonical(meta)}\n---\n\n${text}\n`
+}
+
 for (const path of prerenderPaths) {
+  const body = render(path)
   const html = template
     // Replace the template's build-time title/description/canonical with this route's.
     .replace(/<title>[\s\S]*?<\/title>/, '<!--head-->')
@@ -150,7 +199,7 @@ for (const path of prerenderPaths) {
     .replace(/\s*<meta\s+name="bingbot"[\s\S]*?\/>/, '')
     .replace('<!--head-->', headFor(path))
     .replace('</head>', `${preloadTagsFor(path)}${schemaTagFor(path)}\n  </head>`)
-    .replace('<div id="root"></div>', `<div id="root">${render(path)}</div>`)
+    .replace('<div id="root"></div>', `<div id="root">${body}</div>`)
     .replace(/(?<!data-call-chooser="true" )href="tel:([^"]+)"/g, 'href="tel:$1" onclick="return gtag_report_conversion(\'tel:$1\');"')
 
   // Written twice: `about.html` is what flat static hosts (and `vite preview`,
@@ -164,6 +213,7 @@ for (const path of prerenderPaths) {
     mkdirSync(dirname(file), { recursive: true })
     writeFileSync(file, html)
   }
+  writeFileSync(resolve(root, `dist${markdownPath(path)}`), markdownFor(path, body))
   console.log(`prerendered ${path.padEnd(9)} → ${targets.join(', ')}`)
 }
 

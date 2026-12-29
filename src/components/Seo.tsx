@@ -31,7 +31,7 @@ export function Seo({ schema, ...meta }: Props) {
   const title = fullTitle(meta)
   const url = canonical(meta)
   const image = ogImage(meta)
-  const { description, type = 'website', noindex, publishedTime, modifiedTime, section, keywords } = meta
+  const { path, description, type = 'website', noindex, publishedTime, modifiedTime, section, keywords } = meta
 
   useEffect(() => {
     document.title = title
@@ -88,6 +88,11 @@ export function Seo({ schema, ...meta }: Props) {
     }
     link.href = url
 
+    // The prerender writes a Markdown copy of every page it emits. This only
+    // moves the link along with navigation; it never invents one.
+    const markdown = document.head.querySelector<HTMLLinkElement>('link[rel="alternate"][type="text/markdown"]')
+    if (markdown) markdown.href = path === '/' ? '/index.md' : `${path}.md`
+
     const id = 'page-schema'
     document.getElementById(id)?.remove()
     if (schema) {
@@ -99,6 +104,7 @@ export function Seo({ schema, ...meta }: Props) {
     }
   }, [
     title,
+    path,
     description,
     url,
     image.url,

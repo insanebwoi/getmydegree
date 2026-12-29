@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { Navbar } from './Navbar'
 import { Footer } from './Footer'
 import { ContactBar } from './ContactBar'
+import { AgentTools } from './AgentTools'
 import { trackConversion, trackPageView, trackedLinkFromEvent } from '../data/tracking'
 
 function ScrollToTop() {
@@ -87,6 +88,7 @@ export function Layout() {
       <PixelPageView />
       <AdsPageView />
       <ConversionClicks />
+      <AgentTools />
       <Navbar />
       <main id="main">
         <Outlet />

@@ -19,6 +19,7 @@
     "react-router-dom": "^7.18.3"
   },
   "devDependencies": {
+    "@joplin/turndown-plugin-gfm": "^1.0.73",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.18",
@@ -28,6 +29,7 @@
     "marked": "^18.0.11",
     "oxlint": "^1.79.0",
     "tailwindcss": "^4.3.3",
+    "turndown": "^7.2.5",
     "typescript": "~6.0.2",
     "vite": "^8.2.2"
   }
