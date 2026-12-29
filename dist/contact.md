@@ -36,7 +36,9 @@ Zero obligation
 
 UGC Recognized Partners No Attendance Requirement Confidential Guidance
 
-Need urgent assistance? [Chat directly on WhatsApp: +91 73566 44343](https://wa.me/919074411277?text=Hello%20GetMyDegree%2C%20I%20would%20like%20urgent%20academic%20counselling%20assistance.)
+Need urgent assistance? Chat on WhatsApp:
+
+[Thrissur: +91 90744 11277](https://wa.me/919074411277?text=Hello%20GetMyDegree%2C%20I%20would%20like%20urgent%20academic%20counselling%20assistance.) [Tirur: +91 73566 44343](https://wa.me/917356644343?text=Hello%20GetMyDegree%2C%20I%20would%20like%20urgent%20academic%20counselling%20assistance.)
 
 Follow us
 

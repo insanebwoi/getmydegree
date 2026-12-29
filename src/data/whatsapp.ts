@@ -1,6 +1,6 @@
 import { site } from './site'
 
-/** One number, one place. */
+/** The main line. Each branch also has its own number, in `centers`. */
 export const WHATSAPP_NUMBER = '919074411277'
 
 /** The studio that built the site. Its own number, not the counselling line. */
@@ -36,8 +36,9 @@ function compose(heading: string, rows: (string | null)[], link: string = site.u
   return `*${heading}*\n\n${body}\n\n${link}`
 }
 
-export function href(message: string) {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+/** Opens a chat with the main line, or with one branch when its number is given. */
+export function href(message: string, number: string = WHATSAPP_NUMBER) {
+  return `https://wa.me/${number.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`
 }
 
 /**

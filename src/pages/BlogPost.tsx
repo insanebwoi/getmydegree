@@ -12,7 +12,7 @@ import { BlogSearch } from '../components/BlogSearch'
 import { ShareArticle } from '../components/ShareArticle'
 import { CallPrompt } from '../components/CallPrompt'
 import { ImageRightsMeta } from '../components/ImageRightsMeta'
-import { formatDate, getBody, getFaqs, getPost, loadBody, relatedPosts, withLiveLinks } from '../data/posts'
+import { categoryId, formatDate, getBody, getFaqs, getPost, loadBody, relatedPosts, withLiveLinks } from '../data/posts'
 import { useIsPublished } from '../data/usePublishedPosts'
 import NotFound from './NotFound'
 
@@ -82,7 +82,7 @@ export default function BlogPost() {
           <li aria-hidden="true">/</li>
           <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
             <Link
-              to={`/blog?category=${encodeURIComponent(post.category)}`}
+              to={`/blog#${categoryId(post.category)}`}
               itemProp="item"
               className="hover:text-navy"
             >

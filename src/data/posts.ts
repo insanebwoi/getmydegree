@@ -114,6 +114,10 @@ export const postsByDate = posts
 
 export const categories = [...new Set(allPosts.map((p) => p.category))].sort()
 
+/** Where a topic's articles are listed. An address on /blog itself, not a
+ *  `?category=` variant, which robots.txt keeps search engines out of. */
+export const categoryId = (category: string) => category.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+
 /** Looks through every article, including ones not yet released: a caller that
  *  cares about the difference asks `isPublished` itself. */
 export function getPost(slug: string) {

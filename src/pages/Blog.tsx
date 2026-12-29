@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { ArrowRight, ChevronDown, HelpCircle } from 'lucide-react'
 import { Seo } from '../components/Seo'
 import { pageMeta } from '../data/meta'
@@ -9,7 +9,7 @@ import { PageHero } from '../components/PageHero'
 import { BlogSearch } from '../components/BlogSearch'
 import { Photo } from '../components/Photo'
 import { ImageRightsMeta } from '../components/ImageRightsMeta'
-import { categories, formatDate, PAGE_SIZE, type Post } from '../data/posts'
+import { categories, categoryId, formatDate, PAGE_SIZE, type Post } from '../data/posts'
 import { usePublishedPosts } from '../data/usePublishedPosts'
 import { isPreviewing } from '../data/postSchedule'
 
@@ -70,6 +70,13 @@ export default function Blog() {
   // the query is applied once hydration is done.
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
+
+  // The topic link above an article leads to that topic's list below. The
+  // router does not scroll to a hash, and the layout has just gone to the top.
+  const { hash } = useLocation()
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'instant' })
+  }, [hash])
   const query = mounted ? (params.get('q') ?? '') : ''
   const [category, setCategory] = useState<string | null>(null)
   const [page, setPage] = useState(1)
@@ -321,15 +328,24 @@ export default function Blog() {
             first page are reachable only through the sitemap. */}
         <nav aria-label="All articles" className="mt-16 border-t border-line pt-10">
           <h2 className="t-h3 font-display font-medium text-ink">All articles</h2>
-          <ul className="mt-5 grid gap-x-8 gap-y-2.5 text-sm sm:grid-cols-2">
-            {live.map((post) => (
-              <li key={post.slug}>
-                <Link to={`/blog/${post.slug}`} className="text-ink/80 hover:text-navy hover:underline">
-                  {post.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {categories.map((name) => {
+            const inTopic = live.filter((post) => post.category === name)
+            if (inTopic.length === 0) return null
+            return (
+              <section key={name} id={categoryId(name)} className="mt-8 scroll-mt-28">
+                <h3 className="font-display text-base font-medium text-ink">{name}</h3>
+                <ul className="mt-3 grid gap-x-8 gap-y-2.5 text-sm sm:grid-cols-2">
+                  {inTopic.map((post) => (
+                    <li key={post.slug}>
+                      <Link to={`/blog/${post.slug}`} className="text-ink/80 hover:text-navy hover:underline">
+                        {post.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )
+          })}
         </nav>
       </section>
 

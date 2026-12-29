@@ -399,18 +399,26 @@ export default function Contact() {
 
               {/* Bottom Quick Help Bar */}
               <div className="mt-6 border-t border-line/60 pt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-                <span>Need urgent assistance?</span>
-                <a
-                  href={href(
-                    'Hello GetMyDegree, I would like urgent academic counselling assistance.',
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="action gap-1 font-semibold text-[#25D366] hover:underline"
-                >
-                  <MessageCircle size={14} />
-                  <span>Chat directly on WhatsApp: +91 73566 44343</span>
-                </a>
+                <span>Need urgent assistance? Chat on WhatsApp:</span>
+                <div className="flex flex-wrap gap-x-4 gap-y-2">
+                  {centers.map((c) => (
+                    <a
+                      key={c.branch}
+                      href={href(
+                        'Hello GetMyDegree, I would like urgent academic counselling assistance.',
+                        c.phoneHref,
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="action gap-1 font-semibold text-[#25D366] hover:underline"
+                    >
+                      <MessageCircle size={14} aria-hidden="true" />
+                      <span>
+                        {c.branch}: +91 {c.phone}
+                      </span>
+                    </a>
+                  ))}
+                </div>
               </div>
 
               {/* Follow Us */}
