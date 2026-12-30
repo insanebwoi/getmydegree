@@ -158,9 +158,9 @@ Official Knowledge Base
 
 ## More from the blog
 
+-    [![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it") Study advice B.Tech Cyber Security: scope, syllabus and who should choose it 7 min read](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
+-    [![Get My Degree cover: A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/images/covers/digital-marketing-career-after-bba.webp?v=1d28e78e "Get My Degree cover: A digital marketing career after a BBA, B.Com or BA") Study advice A digital marketing career after a BBA, B.Com or BA 6 min read](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
 -    [![Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes](https://getmydegreeedu.com/images/covers/data-analytics-career-without-engineering.webp?v=18b29561 "Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes") Study advice A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes 7 min read](https://getmydegreeedu.com/blog/data-analytics-career-without-engineering)
--    [![Get My Degree cover: A B.Tech after 30: is it worth it for working professionals?](https://getmydegreeedu.com/images/covers/btech-after-30-working-professionals.webp?v=a2b71a8c "Get My Degree cover: A B.Tech after 30: is it worth it for working professionals?") Study advice A B.Tech after 30: is it worth it for working professionals? 7 min read](https://getmydegreeedu.com/blog/btech-after-30-working-professionals)
--    [![Get My Degree cover: Changing career at 30 or 35 with an online degree](https://getmydegreeedu.com/images/covers/career-change-at-30-online-degree.webp?v=a2c8602f "Get My Degree cover: Changing career at 30 or 35 with an online degree") Study advice Changing career at 30 or 35 with an online degree 7 min read](https://getmydegreeedu.com/blog/career-change-at-30-online-degree)
 
 [All articles](https://getmydegreeedu.com/blog)
 

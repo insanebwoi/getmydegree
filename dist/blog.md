@@ -12,13 +12,41 @@ Get My Degree Knowledge Base
 
 The official educational intelligence desk. Straight, verified answers on UGC-DEB recognition, lateral entry, university approvals, and degree programs for working professionals.
 
-127 articles
+129 articles
+
+[
+
+![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it")
+
+Study advice 30 December 2026 · 7 min read
+
+## B.Tech Cyber Security: scope, syllabus and who should choose it
+
+Several KTU-affiliated colleges now offer B.Tech CSE (Cyber Security). What the branch covers, the kinds of work it leads to, how it compares with plain CSE and with a BCA plus certifications, and who it suits.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
+
+[
+
+![Get My Degree cover: A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/images/covers/digital-marketing-career-after-bba.webp?v=1d28e78e "Get My Degree cover: A digital marketing career after a BBA, B.Com or BA")
+
+Study advice 6 min read
+
+## A digital marketing career after a BBA, B.Com or BA
+
+Digital marketing hires on skills and proof of results more than on the name of your degree. How a BBA, B.Com or BA graduate in Kerala can pick a role, use free certifications and build a real portfolio.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
 
 [
 
 ![Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes](https://getmydegreeedu.com/images/covers/data-analytics-career-without-engineering.webp?v=18b29561 "Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes")
 
-Study advice 29 December 2026 · 7 min read
+Study advice 7 min read
 
 ## A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes
 
@@ -126,35 +154,7 @@ Read the article
 
 ](https://getmydegreeedu.com/blog/kerala-psc-jobs-for-btech-graduates)
 
-[
-
-![Get My Degree cover: The 2027 B.Tech admission calendar for Kerala: KEAM, LET and working-professional dates to watch](https://getmydegreeedu.com/images/covers/btech-admission-calendar-2027-kerala.webp?v=c0cbc777 "Get My Degree cover: The 2027 B.Tech admission calendar for Kerala: KEAM, LET and working-professional dates to watch")
-
-Admissions 6 min read
-
-## The 2027 B.Tech admission calendar for Kerala: KEAM, LET and working-professional dates to watch
-
-A month-by-month calendar for B.Tech and M.Tech admissions in Kerala in 2027: KEAM, the lateral entry test, KTU's working-professional B.Tech and GATE 2027. What is confirmed, what is only expected, and where to check.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/btech-admission-calendar-2027-kerala)
-
-[
-
-![Get My Degree cover: Your degree on DigiLocker: certificates, marksheets and the NAD explained](https://getmydegreeedu.com/images/covers/degree-certificate-digilocker-nad.webp?v=4ddd1c9b "Get My Degree cover: Your degree on DigiLocker: certificates, marksheets and the NAD explained")
-
-Recognition 7 min read
-
-## Your degree on DigiLocker: certificates, marksheets and the NAD explained
-
-How the National Academic Depository and DigiLocker hold your degree and mark lists, how to find them, how ABC and APAAR IDs fit in, what the law says about their validity, and what to do if your university has not uploaded yours.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/degree-certificate-digilocker-nad)
-
-Showing 10 of 127 articles
+Showing 10 of 129 articles
 
 ## All articles
 
@@ -251,6 +251,8 @@ Showing 10 of 127 articles
 
 ### Study advice
 
+-   [B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
+-   [A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
 -   [A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes](https://getmydegreeedu.com/blog/data-analytics-career-without-engineering)
 -   [A B.Tech after 30: is it worth it for working professionals?](https://getmydegreeedu.com/blog/btech-after-30-working-professionals)
 -   [Changing career at 30 or 35 with an online degree](https://getmydegreeedu.com/blog/career-change-at-30-online-degree)
