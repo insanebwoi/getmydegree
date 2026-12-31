@@ -40,7 +40,7 @@ We explain the regular-course issue, and the 2026 Kerala High Court ruling behin
 
 The UPSC Civil Services Examination asks for a bachelor's degree from a recognised university, and the Kerala Administrative Service also asks for a degree. Read the eligibility section of the current notification before you apply, because conditions such as age limits and attempts change.
 
-A BA has a real advantage here. Subjects such as History, Political Science, Sociology, Public Administration, Economics, Geography and Malayalam literature are all available as UPSC optional subjects, so your degree can double as preparation. Our guide to KAS degree eligibility covers the Kerala side.
+A BA has a real advantage here. Subjects such as History, Political Science, Sociology, Public Administration, Economics, Geography and Malayalam literature are all available as UPSC optional subjects, so your degree can double as preparation. Our guide to [KAS degree eligibility](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility) covers the Kerala side.
 
 ## Can you become a teacher after a distance BA?
 

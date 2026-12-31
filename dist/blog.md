@@ -12,13 +12,41 @@ Get My Degree Knowledge Base
 
 The official educational intelligence desk. Straight, verified answers on UGC-DEB recognition, lateral entry, university approvals, and degree programs for working professionals.
 
-129 articles
+131 articles
+
+[
+
+![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained")
+
+Study advice 31 December 2026 · 6 min read
+
+## Robotics, automation and mechatronics: the newer B.Tech branches explained
+
+Robotics and Automation and Mechatronics combine mechanical, electrical, electronics and computing. What they cover, which diplomas lead to them, the kinds of work they suit, and what GATE 2027's new Robotics and Automation paper means.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
+
+[
+
+![Get My Degree cover: Kerala Administrative Service (KAS): degree eligibility and planning your degree around it](https://getmydegreeedu.com/images/covers/kas-exam-degree-eligibility.webp?v=425827a2 "Get My Degree cover: Kerala Administrative Service (KAS): degree eligibility and planning your degree around it")
+
+Recognition 7 min read
+
+## Kerala Administrative Service (KAS): degree eligibility and planning your degree around it
+
+Every KAS stream needs a bachelor's degree in any subject from a recognised university. What the three streams are, the age limits in the last notification, whether a distance degree counts, and how to time your degree.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility)
 
 [
 
 ![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it")
 
-Study advice 30 December 2026 · 7 min read
+Study advice 7 min read
 
 ## B.Tech Cyber Security: scope, syllabus and who should choose it
 
@@ -126,35 +154,7 @@ Read the article
 
 ](https://getmydegreeedu.com/blog/polytechnic-diploma-to-btech-branch)
 
-[
-
-![Get My Degree cover: Name or date-of-birth mistake on your degree certificate? How to get it corrected](https://getmydegreeedu.com/images/covers/degree-certificate-name-correction.webp?v=9ffbc697 "Get My Degree cover: Name or date-of-birth mistake on your degree certificate? How to get it corrected")
-
-Recognition 7 min read
-
-## Name or date-of-birth mistake on your degree certificate? How to get it corrected
-
-Why the SSLC is the base record, how Kerala universities correct names and dates of birth through the examination wing, when you need a gazette notification, and why to fix it before Gulf attestation or Kerala PSC verification.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/degree-certificate-name-correction)
-
-[
-
-![Get My Degree cover: Kerala PSC jobs for B.Tech graduates, beyond Assistant Engineer](https://getmydegreeedu.com/images/covers/kerala-psc-jobs-for-btech-graduates.webp?v=5cb7c839 "Get My Degree cover: Kerala PSC jobs for B.Tech graduates, beyond Assistant Engineer")
-
-Recognition 7 min read
-
-## Kerala PSC jobs for B.Tech graduates, beyond Assistant Engineer
-
-Assistant Engineer is the best-known Kerala PSC post for engineers, but not the only one. Polytechnic lecturer posts, inspectorate posts, board and authority posts, and departmental quotas for serving staff also ask for a B.Tech.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/kerala-psc-jobs-for-btech-graduates)
-
-Showing 10 of 129 articles
+Showing 10 of 131 articles
 
 ## All articles
 
@@ -216,6 +216,7 @@ Showing 10 of 129 articles
 
 ### Recognition
 
+-   [Kerala Administrative Service (KAS): degree eligibility and planning your degree around it](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility)
 -   [Lost your degree certificate? How to get a duplicate from a Kerala university](https://getmydegreeedu.com/blog/duplicate-degree-certificate-kerala)
 -   [Name or date-of-birth mistake on your degree certificate? How to get it corrected](https://getmydegreeedu.com/blog/degree-certificate-name-correction)
 -   [Kerala PSC jobs for B.Tech graduates, beyond Assistant Engineer](https://getmydegreeedu.com/blog/kerala-psc-jobs-for-btech-graduates)
@@ -251,6 +252,7 @@ Showing 10 of 129 articles
 
 ### Study advice
 
+-   [Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 -   [B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
 -   [A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
 -   [A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes](https://getmydegreeedu.com/blog/data-analytics-career-without-engineering)

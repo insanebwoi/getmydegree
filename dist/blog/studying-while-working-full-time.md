@@ -158,9 +158,9 @@ Official Knowledge Base
 
 ## More from the blog
 
+-    [![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained") Study advice Robotics, automation and mechatronics: the newer B.Tech branches explained 6 min read](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 -    [![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it") Study advice B.Tech Cyber Security: scope, syllabus and who should choose it 7 min read](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
 -    [![Get My Degree cover: A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/images/covers/digital-marketing-career-after-bba.webp?v=1d28e78e "Get My Degree cover: A digital marketing career after a BBA, B.Com or BA") Study advice A digital marketing career after a BBA, B.Com or BA 6 min read](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
--    [![Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes](https://getmydegreeedu.com/images/covers/data-analytics-career-without-engineering.webp?v=18b29561 "Get My Degree cover: A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes") Study advice A data analytics career without an engineering degree: the BCA, B.Sc and B.Com routes 7 min read](https://getmydegreeedu.com/blog/data-analytics-career-without-engineering)
 
 [All articles](https://getmydegreeedu.com/blog)
 
