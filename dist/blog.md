@@ -12,13 +12,41 @@ Get My Degree Knowledge Base
 
 The official educational intelligence desk. Straight, verified answers on UGC-DEB recognition, lateral entry, university approvals, and degree programs for working professionals.
 
-131 articles
+133 articles
+
+[
+
+![Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/images/covers/btech-education-loan-scholarship-kerala.webp?v=fbc1ab2d "Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala")
+
+Fees 1 January 2027 · 6 min read
+
+## Education loans and scholarships for B.Tech students in Kerala
+
+How B.Tech students in Kerala can pay for the degree: bank education loans, the PM-Vidyalaxmi scheme, AICTE's Pragati, Saksham and Swanath scholarships, fee concessions through KEAM, and Kerala's e-Grantz scholarships.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala)
+
+[
+
+![Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/images/covers/finish-degree-2027-plan.webp?v=2a2013b3 "Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults")
+
+Study advice 7 min read
+
+## Finish your degree in 2027: a 12-month plan for working adults
+
+A month-by-month plan for a working adult in Kerala who wants to finish, or finally start, a degree in 2027: what to decide in January, which admission cycle to join, and where people usually drop out.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 
 [
 
 ![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained")
 
-Study advice 31 December 2026 · 6 min read
+Study advice 6 min read
 
 ## Robotics, automation and mechatronics: the newer B.Tech branches explained
 
@@ -126,35 +154,7 @@ Read the article
 
 ](https://getmydegreeedu.com/blog/career-change-at-30-online-degree)
 
-[
-
-![Get My Degree cover: Lost your degree certificate? How to get a duplicate from a Kerala university](https://getmydegreeedu.com/images/covers/duplicate-degree-certificate-kerala.webp?v=c85dfc14 "Get My Degree cover: Lost your degree certificate? How to get a duplicate from a Kerala university")
-
-Recognition 6 min read
-
-## Lost your degree certificate? How to get a duplicate from a Kerala university
-
-The steps for a lost or damaged degree certificate in Kerala: police report, newspaper notice, affidavit and application, how Kerala University, Calicut and others differ, and what to use while you wait.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/duplicate-degree-certificate-kerala)
-
-[
-
-![Get My Degree cover: Your polytechnic diploma and the B.Tech branch it leads to](https://getmydegreeedu.com/images/covers/polytechnic-diploma-to-btech-branch.webp?v=4e407f50 "Get My Degree cover: Your polytechnic diploma and the B.Tech branch it leads to")
-
-Admissions 7 min read
-
-## Your polytechnic diploma and the B.Tech branch it leads to
-
-Can a mechanical diploma holder join B.Tech Computer Science through lateral entry? What the Kerala LET prospectus actually says about branches, and why most diploma holders still do best in a branch close to their own.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/polytechnic-diploma-to-btech-branch)
-
-Showing 10 of 131 articles
+Showing 10 of 133 articles
 
 ## All articles
 
@@ -210,6 +210,7 @@ Showing 10 of 131 articles
 
 ### Fees
 
+-   [Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala)
 -   [What a B.Tech for working professionals costs in Kerala](https://getmydegreeedu.com/blog/btech-fees-kerala-working-professionals)
 -   [How to ask your employer to sponsor or reimburse your degree](https://getmydegreeedu.com/blog/employer-sponsored-degree-india)
 -   [What a degree actually costs, and how the instalments work](https://getmydegreeedu.com/blog/what-a-degree-costs-and-how-emi-works)
@@ -252,6 +253,7 @@ Showing 10 of 131 articles
 
 ### Study advice
 
+-   [Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 -   [Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 -   [B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
 -   [A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)

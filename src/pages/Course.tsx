@@ -31,7 +31,9 @@ export default function Course() {
   const detail = courseDetail[course.code]
   const faqs = courseFaqs[course.code]
   const isBtech = course.code === 'B.Tech'
-  const format = course.delivery?.format ?? 'Distance / online, no attendance'
+  // Social work is the one distance programme with time in the field.
+  const attendance = course.code === 'MSW' ? 'Supervised field work' : 'No attendance'
+  const format = course.delivery?.format ?? `Distance / online, ${attendance.toLowerCase()}`
   const facts = [
     { icon: GraduationCap, label: 'Level', value: `${level} (${course.level})` },
     { icon: CalendarDays, label: 'Duration', value: course.years },
@@ -76,7 +78,7 @@ export default function Course() {
           <div aria-hidden="true" className="course-grid absolute inset-0 -z-10" />
 
           <Reveal className="relative mx-auto max-w-2xl">
-            <span className="badge text-ink/80">{level} programme</span>
+            <span className="badge text-ink/80">{course.delivery ? `${level} programme` : course.name}</span>
             <h1 className="t-h1 mt-4">
               {course.delivery ? (
                 <>
@@ -85,7 +87,8 @@ export default function Course() {
                 </>
               ) : (
                 <>
-                  Distance {course.code} <span className="text-navy">{course.name}</span>
+                  {course.code === 'MBA' ? 'Online and distance' : 'Distance'} {course.code}{' '}
+                  <span className="text-navy">in Kerala</span>
                 </>
               )}
             </h1>
@@ -93,7 +96,7 @@ export default function Course() {
 
             {/* The three facts a reader checks before anything else. */}
             <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-xs font-medium text-ink/75 sm:text-sm">
-              {[course.years, course.field, course.delivery ? course.delivery.recognition : 'No attendance'].map((fact) => (
+              {[course.years, course.field, course.delivery ? course.delivery.recognition : attendance].map((fact) => (
                 <li
                   key={fact}
                   className="rounded-full border border-navy/10 bg-white/70 px-3 py-1.5 backdrop-blur-sm"

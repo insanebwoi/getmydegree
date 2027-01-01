@@ -25,13 +25,26 @@
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <script>
-      // The same build is also reachable on the host's preview domain
-      // (*.technotalim.in). Only getmydegreeedu.com may be indexed.
-      if (/(^|\.)technotalim\.in$/.test(location.hostname)) {
-        document.querySelectorAll('meta[name="robots"],meta[name="googlebot"],meta[name="bingbot"]').forEach(function (m) {
-          m.setAttribute('content', 'noindex, nofollow')
-        })
-      }
+      // One address in search: www goes to the main address, and a copy of the
+      // build served from any other host stays out of the index.
+      (function () {
+        var main = 'getmydegreeedu.com'
+        var host = location.hostname
+        if (host === 'www.' + main) {
+          // Once per visit, so a host rule pointing the other way cannot loop.
+          try {
+            if (sessionStorage.getItem('www-moved')) return
+            sessionStorage.setItem('www-moved', '1')
+          } catch (e) {
+            return
+          }
+          location.replace('https://' + main + location.pathname + location.search + location.hash)
+        } else if (host !== main) {
+          document.querySelectorAll('meta[name="robots"],meta[name="googlebot"],meta[name="bingbot"]').forEach(function (m) {
+            m.setAttribute('content', 'noindex, nofollow')
+          })
+        }
+      })()
     </script>
     <link rel="preload" href="/fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/work-sans-variable.woff2" as="font" type="font/woff2" crossorigin />

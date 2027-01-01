@@ -93,7 +93,7 @@ Get everything in writing. Ask for the full fee for all four years, including sp
 -   Pay only to the college's official account and keep every receipt.
 -   Be cautious of anyone collecting "donations" or cash outside the published fee.
 -   For NRI quota seats, check the sponsor documents CEE requires; the December 2026 notice lists them in detail.
--   If you will need a loan, see our guide to education loans and scholarships for B.Tech students before you commit.
+-   If you will need a loan, see our guide to [education loans and scholarships for B.Tech students](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala) before you commit.
 
 ## Do these college types matter for working professionals and diploma holders?
 

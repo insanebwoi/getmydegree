@@ -4,9 +4,9 @@ description: "BCA (Bachelor of Computer Applications) by distance or online: a 3
 url: https://getmydegreeedu.com/courses/bca
 ---
 
-Undergraduate programme
+Bachelor of Computer Applications
 
-# Distance BCA Bachelor of Computer Applications
+# Distance BCA in Kerala
 
 Develop programming, systems, and software engineering skills.
 
@@ -74,6 +74,20 @@ People working in IT support or self-taught in code who need a recognized qualif
 4.  4Confirmation of admission and enrolment, with fee instalments arranged
 
 The awarding university, its recognition status and the fee for a given intake are confirmed in writing during counselling, since they vary by programme and academic year.
+
+## BCA questions, answered
+
+### Is a distance or online BCA valid?
+
+Yes, if the university is UGC recognized and the BCA has UGC-DEB entitlement in your mode for the session you join. It is then equivalent to a regular BCA, and it is the most direct route to an MCA later. Check the entitlement yourself before you pay.
+
+### Can I join a BCA without a computer background?
+
+Yes. The first semester usually starts from the basics, and regular practice matters more than earlier knowledge. Some universities ask for mathematics at Plus Two, so check the rule for your programme.
+
+### Will a BCA get me a software job?
+
+It meets the degree requirement at many companies, but recruiters also test your coding. Two or three working projects help as much as the degree. IT support, software testing and junior web development are realistic first jobs.
 
 ## Related programmes
 

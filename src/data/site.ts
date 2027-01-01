@@ -44,6 +44,8 @@ export const centers = [
     locality: 'Vadanappally',
     postalCode: '680614',
     map: 'https://www.google.com/maps/search/?api=1&query=Labba+Building+Beach+Road+Vadanappally+Thrissur+680614',
+    /** The article written for this district, linked from every footer. */
+    guide: { to: '/blog/distance-education-thrissur', label: 'Distance education in Thrissur' },
   },
   {
     city: 'Malappuram',
@@ -54,6 +56,7 @@ export const centers = [
     locality: 'Tirur',
     postalCode: '676101',
     map: 'https://www.google.com/maps/search/?api=1&query=Forza+Mall+Tirur+Malappuram+676101',
+    guide: { to: '/blog/distance-education-malappuram', label: 'Distance education in Malappuram (Tirur)' },
   },
 ]
 

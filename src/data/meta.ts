@@ -114,7 +114,7 @@ export function metaFor(path: string): PageMeta {
     if (course) {
       const level = course.level === 'UG' ? 'Undergraduate' : 'Postgraduate'
       return {
-        title: `Distance ${course.code} Degree in Kerala`,
+        title: course.code === 'MBA' ? 'Online & Distance MBA in Kerala' : `Distance ${course.code} Degree in Kerala`,
         description: `${course.code} (${course.name}) by distance or online: a ${course.years} ${level.toLowerCase()} programme you study around work. Eligibility and admission.`,
         path,
       }

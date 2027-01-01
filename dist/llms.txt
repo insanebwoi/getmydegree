@@ -9,6 +9,7 @@ Get My Degree was established in 2021 and operates physical counselling centres 
 - [Home](https://getmydegreeedu.com/): Overview of the admission process, the four typical student situations (discontinued degree, working professional, long education gap, career upgrade), and programme fee ranges.
 - [About](https://getmydegreeedu.com/about): Who GetMyDegree is, its 2021 founding, its Thrissur and Malappuram centres, and how it assesses eligibility and transfers credit.
 - [Courses](https://getmydegreeedu.com/courses): All ten UG and PG programmes it places students into, filterable by level, with duration, eligibility and study format for each.
+- [Credit transfer](https://getmydegreeedu.com/credit-transfer): How semesters already passed at a recognized university can count towards finishing a degree, with a free assessment.
 - [Universities](https://getmydegreeedu.com/universities): The partner universities that actually award the degrees, in India and the United Kingdom, with how each institution's recognition is confirmed.
 - [Contact](https://getmydegreeedu.com/contact): How to book free academic counselling; phone, email and both physical centre addresses.
 - [Blog](https://getmydegreeedu.com/blog): Plain-language guides on credit transfer, degree recognition for government jobs, and how programme fees and instalments work.
@@ -37,6 +38,8 @@ Ten programmes across engineering, commerce, management, technology, humanities,
 
 ## Guides
 
+- [Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala)
+- [Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 - [Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 - [Kerala Administrative Service (KAS): degree eligibility and planning your degree around it](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility)
 - [B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/blog/btech-cyber-security-scope)

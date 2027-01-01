@@ -4,9 +4,9 @@ description: "B.Sc (Bachelor of Science) by distance or online: a 3 years underg
 url: https://getmydegreeedu.com/courses/bsc
 ---
 
-Undergraduate programme
+Bachelor of Science
 
-# Distance B.Sc Bachelor of Science
+# Distance B.Sc in Kerala
 
 Pursue specializations across science and emerging technology fields.
 

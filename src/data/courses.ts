@@ -42,6 +42,8 @@ export const studyFormat =
 export function studyFormatFor(course: Course) {
   if (course.code === 'B.Tech')
     return 'Classroom and laboratory sessions held in the evenings and at weekends at an AICTE-approved institution, so you keep your job while you study. Engineering is not offered by distance or online mode, because the practical work has to be done in a lab.'
+  if (course.code === 'MSW')
+    return 'Distance and online learning with no fixed class hours, plus supervised field work with an approved agency, often near where you live. The university sets the field work hours, so ask for them in writing before you enrol.'
   return studyFormat
 }
 
@@ -76,6 +78,84 @@ export const courseFaqs: Record<string, { question: string; answer: string }[]> 
       question: 'Is a working-professional B.Tech valid for government jobs and the Gulf?',
       answer:
         'An AICTE-approved B.Tech from a recognized university is a regular engineering degree, so it is accepted wherever a B.Tech is the requirement, including Kerala PSC and attestation for Gulf jobs. Check the approval of the specific institution before you enrol; we show you where to verify it.',
+    },
+  ],
+  MBA: [
+    {
+      question: 'Who is eligible for an online or distance MBA in Kerala?',
+      answer:
+        'Anyone with a completed bachelor’s degree, in any subject, from a recognized university. Some universities also set a minimum mark or hold their own test or interview. Work experience is usually not required for an Indian online MBA.',
+    },
+    {
+      question: 'Is an online MBA valid?',
+      answer:
+        'Yes, if the university is UGC recognized and its MBA has UGC-DEB entitlement in your mode for the session you join. The UGC’s 2020 regulations then treat it as equivalent to a campus MBA. Posts that ask for a regular course of study are the exception, so read the notification first.',
+    },
+    {
+      question: 'What is the difference between an online and a distance MBA?',
+      answer:
+        'The degree title is the same. An online MBA uses a learning platform with recorded and live sessions, and usually online or proctored exams. A distance MBA relies more on study material, with exams at a centre.',
+    },
+    {
+      question: 'Can I study for an MBA while working full time?',
+      answer:
+        'Yes. Plan for six to ten hours a week, and check when the exams fall against the busy weeks at your job. Ask which specialisations are open in your mode and session before you choose a university.',
+    },
+  ],
+  MSW: [
+    {
+      question: 'Is a distance MSW valid in Kerala?',
+      answer:
+        'It is accepted for most NGO, CSR and social work jobs when the university is UGC recognized and the MSW has UGC-DEB entitlement for your session. It does not meet the rule for posts that ask for a regular course of study, as the Kerala High Court confirmed in January 2026.',
+    },
+    {
+      question: 'Do I have to do field work in a distance MSW?',
+      answer:
+        'Yes. Supervised field work is a core part of every MSW. In distance programmes it is usually a placement with an approved agency, often near your home, recorded in a journal and assessed. Ask the university for the exact hours in writing.',
+    },
+    {
+      question: 'Who can join an MSW?',
+      answer:
+        'Graduates in any subject from a recognized university can usually apply. Check the exact rule at the university you choose.',
+    },
+    {
+      question: 'Can I take a medical or psychiatric social work specialisation by distance?',
+      answer:
+        'Be careful with these two. In 2025 the UGC stopped distance and online programmes covered by the allied and healthcare professions law, and it is not clear how that applies to them. Get the university’s written confirmation before you enrol.',
+    },
+  ],
+  'B.Com': [
+    {
+      question: 'Is a distance B.Com valid for jobs in Kerala?',
+      answer:
+        'Yes, if the university is UGC recognized and the B.Com has UGC-DEB entitlement for your session. It then counts as equivalent to a regular B.Com. A few government posts ask for a regular course of study, so read the notification for the post you want.',
+    },
+    {
+      question: 'What jobs can I get after a distance B.Com?',
+      answer:
+        'Common routes are accounts assistant, billing and GST work, private and cooperative banks, insurance and office administration. It also meets the graduate requirement for many PSC posts and accounts roles in the Gulf, where the degree needs attestation.',
+    },
+    {
+      question: 'Can I finish a B.Com I left halfway?',
+      answer:
+        'Often, yes. Papers you passed at a recognized university may count towards the new degree through credit transfer. The receiving university decides which papers it accepts, so bring every marksheet you have.',
+    },
+  ],
+  BCA: [
+    {
+      question: 'Is a distance or online BCA valid?',
+      answer:
+        'Yes, if the university is UGC recognized and the BCA has UGC-DEB entitlement in your mode for the session you join. It is then equivalent to a regular BCA, and it is the most direct route to an MCA later. Check the entitlement yourself before you pay.',
+    },
+    {
+      question: 'Can I join a BCA without a computer background?',
+      answer:
+        'Yes. The first semester usually starts from the basics, and regular practice matters more than earlier knowledge. Some universities ask for mathematics at Plus Two, so check the rule for your programme.',
+    },
+    {
+      question: 'Will a BCA get me a software job?',
+      answer:
+        'It meets the degree requirement at many companies, but recruiters also test your coding. Two or three working projects help as much as the degree. IT support, software testing and junior web development are realistic first jobs.',
     },
   ],
 }

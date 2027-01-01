@@ -12,6 +12,7 @@ import {
   MessageCircle,
   Newspaper,
   Phone,
+  Repeat,
 } from 'lucide-react'
 import { centers, courses, site } from '../data/site'
 import { reportPhoneConversion } from '../data/tracking'
@@ -31,6 +32,7 @@ const PAGE_LINKS = [
   { to: '/', label: 'Home', hint: 'How finishing your degree works', Icon: Home },
   { to: '/about', label: 'About', hint: 'Who we are, and the record', Icon: Info },
   { to: '/courses', label: 'Courses', hint: 'Ten UG and PG programmes, B.Tech included', Icon: GraduationCap },
+  { to: '/credit-transfer', label: 'Credit transfer', hint: 'Finish a degree you left', Icon: Repeat },
   {
     to: '/universities',
     label: 'Universities',
@@ -88,8 +90,8 @@ export function Footer() {
               wrapping into a band below everything.
             */}
             {/*
-              Five destinations the navbar already carries, so on a phone they
-              are a single wrapped row rather than five 44px rows costing more
+              Destinations the navbar mostly carries already, so on a phone they
+              are a single wrapped row rather than a stack of 44px rows costing more
               height than all nine programmes. From lg they return to a column,
               where the space is free.
             */}
@@ -193,6 +195,12 @@ export function Footer() {
                   >
                     {center.phone}
                   </a>
+                  <Link
+                    to={center.guide.to}
+                    className="action block text-sm text-white/65 underline-offset-2 transition-colors hover:text-gold hover:underline"
+                  >
+                    {center.guide.label}
+                  </Link>
                 </span>
               </address>
             ))}

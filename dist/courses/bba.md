@@ -4,9 +4,9 @@ description: "BBA (Bachelor of Business Administration) by distance or online: a
 url: https://getmydegreeedu.com/courses/bba
 ---
 
-Undergraduate programme
+Bachelor of Business Administration
 
-# Distance BBA Bachelor of Business Administration
+# Distance BBA in Kerala
 
 Master business strategy, operations, and modern management principles.
 

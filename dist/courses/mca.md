@@ -4,9 +4,9 @@ description: "MCA (Master of Computer Applications) by distance or online: a 2 y
 url: https://getmydegreeedu.com/courses/mca
 ---
 
-Postgraduate programme
+Master of Computer Applications
 
-# Distance MCA Master of Computer Applications
+# Distance MCA in Kerala
 
 Deep technical mastery for senior software and architecture roles.
 

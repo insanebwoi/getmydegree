@@ -158,9 +158,9 @@ Official Knowledge Base
 
 ## More from the blog
 
+-    [![Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/images/covers/finish-degree-2027-plan.webp?v=2a2013b3 "Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults") Study advice Finish your degree in 2027: a 12-month plan for working adults 7 min read](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 -    [![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained") Study advice Robotics, automation and mechatronics: the newer B.Tech branches explained 6 min read](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 -    [![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it") Study advice B.Tech Cyber Security: scope, syllabus and who should choose it 7 min read](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
--    [![Get My Degree cover: A digital marketing career after a BBA, B.Com or BA](https://getmydegreeedu.com/images/covers/digital-marketing-career-after-bba.webp?v=1d28e78e "Get My Degree cover: A digital marketing career after a BBA, B.Com or BA") Study advice A digital marketing career after a BBA, B.Com or BA 6 min read](https://getmydegreeedu.com/blog/digital-marketing-career-after-bba)
 
 [All articles](https://getmydegreeedu.com/blog)
 

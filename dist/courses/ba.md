@@ -4,9 +4,9 @@ description: "BA (Bachelor of Arts) by distance or online: a 3 years undergradua
 url: https://getmydegreeedu.com/courses/ba
 ---
 
-Undergraduate programme
+Bachelor of Arts
 
-# Distance BA Bachelor of Arts
+# Distance BA in Kerala
 
 Sharpen critical thinking, writing, and communication abilities.
 

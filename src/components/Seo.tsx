@@ -37,7 +37,9 @@ export function Seo({ schema, ...meta }: Props) {
     document.title = title
     setMeta('name', 'description', description)
     setMeta('name', 'keywords', keywords)
-    const robotsContent = noindex
+    // index.html marks a copy on any other host noindex; do not undo that here.
+    const ownHost = /^(www\.)?getmydegreeedu\.com$/.test(window.location.hostname)
+    const robotsContent = noindex || !ownHost
       ? 'noindex, follow'
       : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
     setMeta('name', 'robots', robotsContent)

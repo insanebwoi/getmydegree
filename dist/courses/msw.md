@@ -4,15 +4,15 @@ description: "MSW (Master of Social Work) by distance or online: a 2 years postg
 url: https://getmydegreeedu.com/courses/msw
 ---
 
-Postgraduate programme
+Master of Social Work
 
-# Distance MSW Master of Social Work
+# Distance MSW in Kerala
 
 Drive change in community development and social services.
 
 -   2 years
 -   Social Work & Development
--   No attendance
+-   Supervised field work
 
 [Ask about eligibility](https://getmydegreeedu.com/contact)
 
@@ -32,7 +32,7 @@ Social Work & Development
 
 Study format
 
-Distance / online, no attendance
+Distance / online, supervised field work
 
 ## Who can apply
 
@@ -42,7 +42,7 @@ If you left an earlier degree partway, read [how credit transfer works for compl
 
 ## How you study
 
-Distance and online learning, with no attendance requirement and no fixed class hours, so the programme runs alongside full-time work.
+Distance and online learning with no fixed class hours, plus supervised field work with an approved agency, often near where you live. The university sets the field work hours, so ask for them in writing before you enrol.
 
 For a realistic picture of the weekly hours, see [finishing a degree while working full time](https://getmydegreeedu.com/blog/studying-while-working-full-time).
 
@@ -74,6 +74,24 @@ People working in community, welfare or NGO settings who need the professional q
 4.  4Confirmation of admission and enrolment, with fee instalments arranged
 
 The awarding university, its recognition status and the fee for a given intake are confirmed in writing during counselling, since they vary by programme and academic year.
+
+## MSW questions, answered
+
+### Is a distance MSW valid in Kerala?
+
+It is accepted for most NGO, CSR and social work jobs when the university is UGC recognized and the MSW has UGC-DEB entitlement for your session. It does not meet the rule for posts that ask for a regular course of study, as the Kerala High Court confirmed in January 2026.
+
+### Do I have to do field work in a distance MSW?
+
+Yes. Supervised field work is a core part of every MSW. In distance programmes it is usually a placement with an approved agency, often near your home, recorded in a journal and assessed. Ask the university for the exact hours in writing.
+
+### Who can join an MSW?
+
+Graduates in any subject from a recognized university can usually apply. Check the exact rule at the university you choose.
+
+### Can I take a medical or psychiatric social work specialisation by distance?
+
+Be careful with these two. In 2025 the UGC stopped distance and online programmes covered by the allied and healthcare professions law, and it is not clear how that applies to them. Get the university’s written confirmation before you enrol.
 
 ## Related programmes
 

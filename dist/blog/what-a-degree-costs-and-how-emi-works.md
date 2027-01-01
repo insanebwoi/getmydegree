@@ -179,9 +179,9 @@ Official Knowledge Base
 
 ## More from the blog
 
+-    [![Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/images/covers/btech-education-loan-scholarship-kerala.webp?v=fbc1ab2d "Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala") Fees Education loans and scholarships for B.Tech students in Kerala 6 min read](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala)
 -    [![Get My Degree cover: What a B.Tech for working professionals costs in Kerala](https://getmydegreeedu.com/images/covers/btech-fees-kerala-working-professionals.webp?v=4591a313 "Get My Degree cover: What a B.Tech for working professionals costs in Kerala") Fees What a B.Tech for working professionals costs in Kerala 6 min read](https://getmydegreeedu.com/blog/btech-fees-kerala-working-professionals)
 -    [![Get My Degree cover: How to ask your employer to sponsor or reimburse your degree](https://getmydegreeedu.com/images/covers/employer-sponsored-degree-india.webp?v=234b1c47 "Get My Degree cover: How to ask your employer to sponsor or reimburse your degree") Fees How to ask your employer to sponsor or reimburse your degree 7 min read](https://getmydegreeedu.com/blog/employer-sponsored-degree-india)
--    [![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained") Study advice Robotics, automation and mechatronics: the newer B.Tech branches explained 6 min read](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 
 [All articles](https://getmydegreeedu.com/blog)
 

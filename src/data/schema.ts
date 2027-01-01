@@ -261,6 +261,34 @@ export const creditTransferSchema: object = graph(
   breadcrumb([{ name: 'Credit transfer', path: '/credit-transfer' }]),
 )
 
+/** One counselling centre. The same node, by @id, on the Contact page and on
+ *  the article written for its district. */
+const centerSchema = (c: (typeof centers)[number]) => ({
+  '@type': 'LocalBusiness',
+  '@id': `${site.url}/contact#${c.city.toLowerCase()}`,
+  name: `${site.name} — ${c.city}`,
+  url: `${site.url}/contact`,
+  telephone: c.phoneHref,
+  email: site.email,
+  image: `${site.url}/logo.webp`,
+  parentOrganization: { '@id': ORG },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: c.address,
+    addressLocality: c.locality,
+    postalCode: c.postalCode,
+    addressRegion: 'Kerala',
+    addressCountry: 'IN',
+  },
+  hasMap: c.map,
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '09:00',
+    closes: '19:00',
+  },
+})
+
 export const contactSchema: object = graph(
   {
     '@type': 'ContactPage',
@@ -270,31 +298,7 @@ export const contactSchema: object = graph(
     isPartOf: { '@id': WEBSITE },
     about: { '@id': ORG },
   },
-  ...centers.map((c) => ({
-    '@type': 'LocalBusiness',
-    '@id': `${site.url}/contact#${c.city.toLowerCase()}`,
-    name: `${site.name} — ${c.city}`,
-    url: `${site.url}/contact`,
-    telephone: c.phoneHref,
-    email: site.email,
-    image: `${site.url}/logo.webp`,
-    parentOrganization: { '@id': ORG },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: c.address,
-      addressLocality: c.locality,
-      postalCode: c.postalCode,
-      addressRegion: 'Kerala',
-      addressCountry: 'IN',
-    },
-    hasMap: c.map,
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00',
-      closes: '19:00',
-    },
-  })),
+  ...centers.map(centerSchema),
   breadcrumb([{ name: 'Contact', path: '/contact' }]),
 )
 
@@ -486,6 +490,14 @@ export function postSchema(slug: string): object | undefined {
       { name: post.title, path: `/blog/${post.slug}` },
     ]),
   ]
+
+  // A district's own guide is about the centre that serves it.
+  const center = centers.find((c) => c.guide.to === `/blog/${post.slug}`)
+  if (center) {
+    const node = centerSchema(center)
+    blogPostingNode.about = { '@id': node['@id'] }
+    nodes.push(node)
+  }
 
   // Add FAQPage structured data if the post has FAQs
   const faqs = getFaqs(post.slug)

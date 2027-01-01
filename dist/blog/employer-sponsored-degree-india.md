@@ -178,8 +178,8 @@ Official Knowledge Base
 ## More from the blog
 
 -    [![Breakdown of UGC approved online degree tuition fees, flexible semester payments, and zero-cost EMI financing options](https://getmydegreeedu.com/images/covers/what-a-degree-costs-and-how-emi-works.webp?v=2b36cc06 "Breakdown of UGC approved online degree tuition fees, flexible semester payments, and zero-cost EMI financing options") Fees What a degree actually costs, and how the instalments work 7 min read](https://getmydegreeedu.com/blog/what-a-degree-costs-and-how-emi-works)
+-    [![Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/images/covers/btech-education-loan-scholarship-kerala.webp?v=fbc1ab2d "Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala") Fees Education loans and scholarships for B.Tech students in Kerala 6 min read](https://getmydegreeedu.com/blog/btech-education-loan-scholarship-kerala)
 -    [![Get My Degree cover: What a B.Tech for working professionals costs in Kerala](https://getmydegreeedu.com/images/covers/btech-fees-kerala-working-professionals.webp?v=4591a313 "Get My Degree cover: What a B.Tech for working professionals costs in Kerala") Fees What a B.Tech for working professionals costs in Kerala 6 min read](https://getmydegreeedu.com/blog/btech-fees-kerala-working-professionals)
--    [![Get My Degree cover: M.Tech for working professionals in Kerala](https://getmydegreeedu.com/images/covers/mtech-working-professionals-kerala.webp?v=24ba0bc5 "Get My Degree cover: M.Tech for working professionals in Kerala") Admissions M.Tech for working professionals in Kerala: what exists, who qualifies and how to check 6 min read](https://getmydegreeedu.com/blog/mtech-working-professionals-kerala)
 
 [All articles](https://getmydegreeedu.com/blog)
 

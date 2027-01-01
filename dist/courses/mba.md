@@ -1,12 +1,12 @@
 ---
-title: "Distance MBA Degree in Kerala | Get My Degree"
+title: "Online & Distance MBA in Kerala | Get My Degree"
 description: "MBA (Master of Business Administration) by distance or online: a 2 years postgraduate programme you study around work. Eligibility and admission."
 url: https://getmydegreeedu.com/courses/mba
 ---
 
-Postgraduate programme
+Master of Business Administration
 
-# Distance MBA Master of Business Administration
+# Online and distance MBA in Kerala
 
 Advanced management for senior roles and strategic decision-making.
 
@@ -74,6 +74,24 @@ Working professionals with a bachelor’s degree who have hit the ceiling a post
 4.  4Confirmation of admission and enrolment, with fee instalments arranged
 
 The awarding university, its recognition status and the fee for a given intake are confirmed in writing during counselling, since they vary by programme and academic year.
+
+## MBA questions, answered
+
+### Who is eligible for an online or distance MBA in Kerala?
+
+Anyone with a completed bachelor’s degree, in any subject, from a recognized university. Some universities also set a minimum mark or hold their own test or interview. Work experience is usually not required for an Indian online MBA.
+
+### Is an online MBA valid?
+
+Yes, if the university is UGC recognized and its MBA has UGC-DEB entitlement in your mode for the session you join. The UGC’s 2020 regulations then treat it as equivalent to a campus MBA. Posts that ask for a regular course of study are the exception, so read the notification first.
+
+### What is the difference between an online and a distance MBA?
+
+The degree title is the same. An online MBA uses a learning platform with recorded and live sessions, and usually online or proctored exams. A distance MBA relies more on study material, with exams at a centre.
+
+### Can I study for an MBA while working full time?
+
+Yes. Plan for six to ten hours a week, and check when the exams fall against the busy weeks at your job. Ask which specialisations are open in your mode and session before you choose a university.
 
 ## Related programmes
 

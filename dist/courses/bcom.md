@@ -4,9 +4,9 @@ description: "B.Com (Bachelor of Commerce) by distance or online: a 3 years unde
 url: https://getmydegreeedu.com/courses/bcom
 ---
 
-Undergraduate programme
+Bachelor of Commerce
 
-# Distance B.Com Bachelor of Commerce
+# Distance B.Com in Kerala
 
 Build expertise in financial reporting, taxation, and accounting practices.
 
@@ -75,6 +75,20 @@ People already working in accounts, billing or finance who need the qualificatio
 4.  4Confirmation of admission and enrolment, with fee instalments arranged
 
 The awarding university, its recognition status and the fee for a given intake are confirmed in writing during counselling, since they vary by programme and academic year.
+
+## B.Com questions, answered
+
+### Is a distance B.Com valid for jobs in Kerala?
+
+Yes, if the university is UGC recognized and the B.Com has UGC-DEB entitlement for your session. It then counts as equivalent to a regular B.Com. A few government posts ask for a regular course of study, so read the notification for the post you want.
+
+### What jobs can I get after a distance B.Com?
+
+Common routes are accounts assistant, billing and GST work, private and cooperative banks, insurance and office administration. It also meets the graduate requirement for many PSC posts and accounts roles in the Gulf, where the degree needs attestation.
+
+### Can I finish a B.Com I left halfway?
+
+Often, yes. Papers you passed at a recognized university may count towards the new degree through credit transfer. The receiving university decides which papers it accepts, so bring every marksheet you have.
 
 ## Related programmes
 

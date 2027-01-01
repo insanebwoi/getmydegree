@@ -4,9 +4,9 @@ description: "M.Com (Master of Commerce) by distance or online: a 2 years postgr
 url: https://getmydegreeedu.com/courses/mcom
 ---
 
-Postgraduate programme
+Master of Commerce
 
-# Distance M.Com Master of Commerce
+# Distance M.Com in Kerala
 
 Specialized commerce with a strong analytics foundation.
 

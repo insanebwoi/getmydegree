@@ -168,8 +168,8 @@ Official Knowledge Base
 ## More from the blog
 
 -    [![Working professional balancing flexible online study schedules, exams, and career commitments](https://getmydegreeedu.com/images/covers/studying-while-working-full-time.webp?v=b1f4af6d "Working professional balancing flexible online study schedules, exams, and career commitments") Study advice How to actually finish a degree while working full time 7 min read](https://getmydegreeedu.com/blog/studying-while-working-full-time)
+-    [![Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/images/covers/finish-degree-2027-plan.webp?v=2a2013b3 "Get My Degree cover: Finish your degree in 2027: a 12-month plan for working adults") Study advice Finish your degree in 2027: a 12-month plan for working adults 7 min read](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 -    [![Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/images/covers/btech-robotics-mechatronics-scope.webp?v=fd76fa62 "Get My Degree cover: Robotics, automation and mechatronics: the newer B.Tech branches explained") Study advice Robotics, automation and mechatronics: the newer B.Tech branches explained 6 min read](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
--    [![Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/images/covers/btech-cyber-security-scope.webp?v=dc2d5f46 "Get My Degree cover: B.Tech Cyber Security: scope, syllabus and who should choose it") Study advice B.Tech Cyber Security: scope, syllabus and who should choose it 7 min read](https://getmydegreeedu.com/blog/btech-cyber-security-scope)
 
 [All articles](https://getmydegreeedu.com/blog)
 
