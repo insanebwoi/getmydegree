@@ -2,6 +2,7 @@ import { centers, courses, site, universities } from './site'
 import { imageRights } from './imageRights'
 import { ogImageFor } from './images'
 import { allPosts, getFaqs, postsByDate } from './posts'
+import { creditTransferFaqs } from './creditTransfer'
 import { courseFaqs, courseSlug, eligibilityFor, studyFormatFor } from './courses'
 
 /**
@@ -256,7 +257,17 @@ export const creditTransferSchema: object = graph(
       { '@type': 'Country', name: 'India' },
     ],
     description:
-      'Assessment of semesters already passed at a recognized university, and admission with advanced standing to a partner university so only the remaining papers are studied.',
+      'Assessment of semesters already passed at a recognized university, and help applying to a partner university, which decides the credits it accepts.',
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${site.url}/credit-transfer#faq`,
+    url: `${site.url}/credit-transfer`,
+    mainEntity: creditTransferFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
   },
   breadcrumb([{ name: 'Credit transfer', path: '/credit-transfer' }]),
 )
