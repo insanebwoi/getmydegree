@@ -78,6 +78,7 @@ function scanGallery(dir: string): GalleryImage[] {
     const rank = FORMAT_PRIORITY.indexOf(ext)
     if (rank === -1) continue
     const name = basename(entry, extname(entry))
+    if (VARIANT.test(name)) continue
     const held = best.get(name)
     if (held && FORMAT_PRIORITY.indexOf(extname(held).toLowerCase()) <= rank) continue
     best.set(name, entry)
@@ -170,7 +171,7 @@ function scanVariants(dir: string, urlPrefix: string, out: Record<string, Varian
   }
   for (const entry of entries) {
     if (entry.isDirectory()) {
-      if (entry.name !== 'gallery') scanVariants(join(dir, entry.name), `${urlPrefix}/${entry.name}`, out)
+      scanVariants(join(dir, entry.name), `${urlPrefix}/${entry.name}`, out)
       continue
     }
     const match = entry.name.match(/^(.+)\.w(\d+)\.webp$/)

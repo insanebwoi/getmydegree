@@ -26,7 +26,7 @@ const escape = (value) =>
 /** Where a page's Markdown copy lives: `/about.md` beside `/about`. */
 const markdownPath = (path) => (path === '/' ? '/index.md' : `${path}.md`)
 
-function headFor(path) {
+function headFor(path, body) {
   const meta = metaFor(path)
   const title = fullTitle(meta)
   const url = canonical(meta)
@@ -84,8 +84,10 @@ function headFor(path) {
   // The hero photograph is the homepage's largest paint. React also emits a
   // preload for it, but inside <body>, after every script and stylesheet;
   // announcing it here lets the browser start on it first.
-  if (path === '/')
-    tags.unshift('<link rel="preload" as="image" href="/images/home/hero-portrait.webp" fetchpriority="high" />')
+  // Its address comes from the rendered page: a preload without the same `?v=`
+  // is a different file to the browser, which then downloads the photo twice.
+  const hero = path === '/' && body.match(/<img src="([^"]*\/hero-portrait\.[^"]*)"/)?.[1]
+  if (hero) tags.unshift(`<link rel="preload" as="image" href="${hero}" fetchpriority="high" />`)
   return tags.join('\n    ')
 }
 
@@ -197,7 +199,7 @@ for (const path of prerenderPaths) {
     .replace(/\s*<meta\s+name="robots"[\s\S]*?\/>/, '')
     .replace(/\s*<meta\s+name="googlebot"[\s\S]*?\/>/, '')
     .replace(/\s*<meta\s+name="bingbot"[\s\S]*?\/>/, '')
-    .replace('<!--head-->', headFor(path))
+    .replace('<!--head-->', headFor(path, body))
     .replace('</head>', `${preloadTagsFor(path)}${schemaTagFor(path)}\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${body}</div>`)
     .replace(/(?<!data-call-chooser="true" )href="tel:([^"]+)"/g, 'href="tel:$1" onclick="return gtag_report_conversion(\'tel:$1\');"')

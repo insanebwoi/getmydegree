@@ -4,7 +4,7 @@ import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
 import type { EmblaCarouselType, EmblaEventType } from 'embla-carousel'
 import { galleryImages } from 'virtual:image-manifest'
-import { images } from '../data/images'
+import { images, imageVariants } from '../data/images'
 
 /**
  * Until pictures are dropped into public/images/gallery, the strip runs on the
@@ -393,6 +393,7 @@ function Tile({
   onOpen: () => void
 }) {
   const [loaded, setLoaded] = useState(false)
+  const srcSet = imageVariants[image.src]?.map((v) => `${v.src} ${v.width}w`).join(', ')
   return (
     <div className="gallery-poster-scale">
       <button
@@ -403,6 +404,10 @@ function Tile({
       >
         <img
           src={image.src}
+          // A poster is under half the screen wide, so the smaller copies
+          // serve it; the full picture loads only when one is opened.
+          srcSet={srcSet}
+          sizes={srcSet && '(min-width: 1280px) 380px, (min-width: 640px) 30vw, 42vw'}
           // Described for image search; the tile's button already names its action.
           alt={`Get My Degree students and graduates in Kerala, photo ${index + 1}`}
           width={image.width}
