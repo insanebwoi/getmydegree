@@ -12,13 +12,41 @@ Get My Degree Knowledge Base
 
 The official educational intelligence desk. Straight, verified answers on UGC-DEB recognition, lateral entry, university approvals, and degree programs for working professionals.
 
-133 articles
+135 articles
+
+[
+
+![Get My Degree cover: How KTU exams, credits and grading work: a guide for new B.Tech students](https://getmydegreeedu.com/images/covers/ktu-exams-credits-grading-explained.webp?v=303dc763 "Get My Degree cover: How KTU exams, credits and grading work: a guide for new B.Tech students")
+
+Study advice 2 January 2027 · 6 min read
+
+## How KTU exams, credits and grading work: a guide for new B.Tech students
+
+A plain guide to how a KTU B.Tech is assessed: semesters and credits, internal marks and the university exam, SGPA and CGPA, supplementary exams and minimum-credit rules, and why your regulation year decides the details.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/ktu-exams-credits-grading-explained)
+
+[
+
+![Get My Degree cover: Moving to Canada or the UK with an Indian distance degree: WES evaluation explained](https://getmydegreeedu.com/images/covers/wes-evaluation-distance-degree.webp?v=929eafe3 "Get My Degree cover: Moving to Canada or the UK with an Indian distance degree: WES evaluation explained")
+
+Recognition 7 min read
+
+## Moving to Canada or the UK with an Indian distance degree: WES evaluation explained
+
+What WES is, why Canada's Express Entry needs an ECA, how WES treats Indian three-year degrees and the documents it wants, how the UK's UK ENIC compares, and how to get transcripts from Kerala universities.
+
+Read the article
+
+](https://getmydegreeedu.com/blog/wes-evaluation-distance-degree)
 
 [
 
 ![Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala](https://getmydegreeedu.com/images/covers/btech-education-loan-scholarship-kerala.webp?v=fbc1ab2d "Get My Degree cover: Education loans and scholarships for B.Tech students in Kerala")
 
-Fees 1 January 2027 · 6 min read
+Fees 6 min read
 
 ## Education loans and scholarships for B.Tech students in Kerala
 
@@ -126,35 +154,7 @@ Read the article
 
 ](https://getmydegreeedu.com/blog/govt-aided-self-financing-btech-college-kerala)
 
-[
-
-![Get My Degree cover: A B.Tech after 30: is it worth it for working professionals?](https://getmydegreeedu.com/images/covers/btech-after-30-working-professionals.webp?v=a2b71a8c "Get My Degree cover: A B.Tech after 30: is it worth it for working professionals?")
-
-Study advice 7 min read
-
-## A B.Tech after 30: is it worth it for working professionals?
-
-There is no upper age limit for KTU's B.Tech for working professionals, so age is not the obstacle. Time, family and money are. When a late B.Tech clearly pays off, and when another qualification would serve you better.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/btech-after-30-working-professionals)
-
-[
-
-![Get My Degree cover: Changing career at 30 or 35 with an online degree](https://getmydegreeedu.com/images/covers/career-change-at-30-online-degree.webp?v=a2c8602f "Get My Degree cover: Changing career at 30 or 35 with an online degree")
-
-Study advice 7 min read
-
-## Changing career at 30 or 35 with an online degree
-
-A career change in your thirties is realistic in Kerala if you choose the target role first, pick the degree that role asks for, and add one practical skill alongside it. Here is how to plan it.
-
-Read the article
-
-](https://getmydegreeedu.com/blog/career-change-at-30-online-degree)
-
-Showing 10 of 133 articles
+Showing 10 of 135 articles
 
 ## All articles
 
@@ -217,6 +217,7 @@ Showing 10 of 133 articles
 
 ### Recognition
 
+-   [Moving to Canada or the UK with an Indian distance degree: WES evaluation explained](https://getmydegreeedu.com/blog/wes-evaluation-distance-degree)
 -   [Kerala Administrative Service (KAS): degree eligibility and planning your degree around it](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility)
 -   [Lost your degree certificate? How to get a duplicate from a Kerala university](https://getmydegreeedu.com/blog/duplicate-degree-certificate-kerala)
 -   [Name or date-of-birth mistake on your degree certificate? How to get it corrected](https://getmydegreeedu.com/blog/degree-certificate-name-correction)
@@ -253,6 +254,7 @@ Showing 10 of 133 articles
 
 ### Study advice
 
+-   [How KTU exams, credits and grading work: a guide for new B.Tech students](https://getmydegreeedu.com/blog/ktu-exams-credits-grading-explained)
 -   [Finish your degree in 2027: a 12-month plan for working adults](https://getmydegreeedu.com/blog/finish-degree-2027-plan)
 -   [Robotics, automation and mechatronics: the newer B.Tech branches explained](https://getmydegreeedu.com/blog/btech-robotics-mechatronics-scope)
 -   [B.Tech Cyber Security: scope, syllabus and who should choose it](https://getmydegreeedu.com/blog/btech-cyber-security-scope)

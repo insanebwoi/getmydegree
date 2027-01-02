@@ -161,9 +161,9 @@ Official Knowledge Base
 
 ## More from the blog
 
+-    [![Get My Degree cover: Moving to Canada or the UK with an Indian distance degree: WES evaluation explained](https://getmydegreeedu.com/images/covers/wes-evaluation-distance-degree.webp?v=929eafe3 "Get My Degree cover: Moving to Canada or the UK with an Indian distance degree: WES evaluation explained") Recognition Moving to Canada or the UK with an Indian distance degree: WES evaluation explained 7 min read](https://getmydegreeedu.com/blog/wes-evaluation-distance-degree)
 -    [![Get My Degree cover: Kerala Administrative Service (KAS): degree eligibility and planning your degree around it](https://getmydegreeedu.com/images/covers/kas-exam-degree-eligibility.webp?v=425827a2 "Get My Degree cover: Kerala Administrative Service (KAS): degree eligibility and planning your degree around it") Recognition Kerala Administrative Service (KAS): degree eligibility and planning your degree around it 7 min read](https://getmydegreeedu.com/blog/kas-exam-degree-eligibility)
 -    [![Get My Degree cover: Lost your degree certificate? How to get a duplicate from a Kerala university](https://getmydegreeedu.com/images/covers/duplicate-degree-certificate-kerala.webp?v=c85dfc14 "Get My Degree cover: Lost your degree certificate? How to get a duplicate from a Kerala university") Recognition Lost your degree certificate? How to get a duplicate from a Kerala university 6 min read](https://getmydegreeedu.com/blog/duplicate-degree-certificate-kerala)
--    [![Get My Degree cover: Name or date-of-birth mistake on your degree certificate? How to get it corrected](https://getmydegreeedu.com/images/covers/degree-certificate-name-correction.webp?v=9ffbc697 "Get My Degree cover: Name or date-of-birth mistake on your degree certificate? How to get it corrected") Recognition Name or date-of-birth mistake on your degree certificate? How to get it corrected 7 min read](https://getmydegreeedu.com/blog/degree-certificate-name-correction)
 
 [All articles](https://getmydegreeedu.com/blog)
 
